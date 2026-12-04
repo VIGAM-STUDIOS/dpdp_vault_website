@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { MotionConfig } from 'motion/react';
 import { Navbar } from './components/Navbar';
 import { HeroShowcase } from './components/HeroShowcase';
 import { EditorialChapters } from './components/EditorialChapters';
@@ -11,18 +12,20 @@ export default function App() {
   const [accessOpen, setAccessOpen] = useState(false);
 
   return (
-    <div id="top" className="min-h-screen bg-[#F5F5F7] text-[#1D1D1F]">
-      <Navbar onOpenAccess={() => setAccessOpen(true)} />
+    <MotionConfig reducedMotion="user">
+      <div id="top" className="min-h-screen bg-[#F5F5F7] text-[#1D1D1F]">
+        <Navbar onOpenAccess={() => setAccessOpen(true)} />
 
-      <main>
-        <HeroShowcase onOpenAccess={() => setAccessOpen(true)} />
-        <EditorialChapters />
-        <InteractiveWorkbench />
-        <SpecTable />
-        <FaqAndCta onOpenAccess={() => setAccessOpen(true)} />
-      </main>
+        <main>
+          <HeroShowcase onOpenAccess={() => setAccessOpen(true)} />
+          <EditorialChapters />
+          <InteractiveWorkbench />
+          <SpecTable />
+          <FaqAndCta onOpenAccess={() => setAccessOpen(true)} />
+        </main>
 
-      <AccessModal isOpen={accessOpen} onClose={() => setAccessOpen(false)} />
-    </div>
+        <AccessModal isOpen={accessOpen} onClose={() => setAccessOpen(false)} />
+      </div>
+    </MotionConfig>
   );
 }
