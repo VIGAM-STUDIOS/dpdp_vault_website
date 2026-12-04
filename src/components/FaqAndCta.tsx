@@ -41,17 +41,24 @@ export function FaqAndCta({ onOpenAccess }: FaqAndCtaProps) {
                       {item.question}
                     </span>
                     <ChevronDown
-                      className={`h-4 w-4 shrink-0 text-[#6E6E73] transition-transform duration-200 ${
+                      className={`h-4 w-4 shrink-0 text-[#6E6E73] transition-transform duration-200 ease-apple ${
                         isOpen ? 'rotate-180' : ''
                       }`}
                       strokeWidth={1.75}
                     />
                   </button>
-                  {isOpen && (
-                    <p className="frame-fade-in mt-3 pr-6 text-[15px] leading-[1.65] text-[#52555A]">
-                      {item.answer}
-                    </p>
-                  )}
+                  <div
+                    {...(!isOpen ? ({ inert: '' } as Record<string, string>) : {})}
+                    className={`grid transition-[grid-template-rows,opacity] duration-200 ease-apple ${
+                      isOpen ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'
+                    }`}
+                  >
+                    <div className="overflow-hidden">
+                      <p className="pt-3 pr-6 text-[14.5px] leading-[1.65] text-[#52555A]">
+                        {item.answer}
+                      </p>
+                    </div>
+                  </div>
                 </div>
               );
             })}
@@ -78,7 +85,7 @@ export function FaqAndCta({ onOpenAccess }: FaqAndCtaProps) {
               <button
                 type="button"
                 onClick={onOpenAccess}
-                className="rounded-full bg-[#337973] px-6 py-3 text-[14.5px] font-medium text-white transition-colors duration-200 hover:bg-[#28625D]"
+                className="rounded-full bg-[#337973] px-6 py-3 text-[14.5px] font-medium text-white transition-[background-color,transform] duration-150 hover:bg-[#28625D] active:scale-[0.98]"
               >
                 Book a 15-min walkthrough
               </button>

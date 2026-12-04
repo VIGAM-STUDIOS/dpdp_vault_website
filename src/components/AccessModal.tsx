@@ -1,5 +1,7 @@
 import { useState, useEffect, FormEvent } from 'react';
 import { X, Check, ArrowRight, Copy } from 'lucide-react';
+import { AnimatePresence, motion } from 'motion/react';
+import { APPLE_EASE } from '../lib/motion';
 
 // Drop a Cal.com or Calendly link here when ready; empty falls back to pre-filled email.
 const BOOKING_URL = '';
@@ -32,8 +34,6 @@ export function AccessModal({ isOpen, onClose }: AccessModalProps) {
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [isOpen, onClose]);
-
-  if (!isOpen) return null;
 
   const trimmedEmail = email.trim();
   const mailtoHref = `mailto:founders@vigamai.com?subject=${encodeURIComponent(
@@ -69,16 +69,28 @@ export function AccessModal({ isOpen, onClose }: AccessModalProps) {
   };
 
   return (
-    <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/30 p-4 backdrop-blur-sm"
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="access-modal-title"
-      onClick={(e) => {
-        if (e.target === e.currentTarget) handleResetAndClose();
-      }}
-    >
-      <div className="frame-fade-in relative w-full max-w-[460px] rounded-2xl border border-black/[0.08] bg-white p-6 shadow-showcase sm:p-7">
+    <AnimatePresence>
+      {isOpen && (
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          exit={{ opacity: 0 }}
+          transition={{ duration: 0.16, ease: APPLE_EASE }}
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/30 p-4 backdrop-blur-sm"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="access-modal-title"
+          onClick={(e) => {
+            if (e.target === e.currentTarget) handleResetAndClose();
+          }}
+        >
+          <motion.div
+            initial={{ opacity: 0, scale: 0.96, y: 6 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            exit={{ opacity: 0, scale: 0.97, y: 4 }}
+            transition={{ duration: 0.18, ease: APPLE_EASE }}
+            className="relative w-full max-w-[460px] rounded-2xl border border-black/[0.08] bg-white p-6 shadow-showcase sm:p-7"
+          >
         <button
           type="button"
           onClick={handleResetAndClose}
@@ -113,7 +125,7 @@ export function AccessModal({ isOpen, onClose }: AccessModalProps) {
                         key={type}
                         type="button"
                         onClick={() => setOrgType(type)}
-                        className={`rounded-xl border px-3 py-2 text-left text-[13px] font-medium transition-all duration-150 ${
+                        className={`rounded-xl border px-3 py-2 text-left text-[13px] font-medium transition-all duration-150 active:scale-[0.98] ${
                           active
                             ? 'border-[#C4DCD9] bg-[#E6F1F0] text-[#1D1D1F]'
                             : 'border-black/[0.08] bg-[#F8F9FA] text-[#52555A] hover:border-black/[0.16]'
@@ -147,7 +159,7 @@ export function AccessModal({ isOpen, onClose }: AccessModalProps) {
               <div className="pt-1">
                 <button
                   type="submit"
-                  className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#337973] px-5 py-2.5 text-[14.5px] font-medium text-white transition-colors duration-200 hover:bg-[#28625D]"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#337973] px-5 py-2.5 text-[14.5px] font-medium text-white transition-[background-color,transform] duration-150 hover:bg-[#28625D] active:scale-[0.98]"
                 >
                   Book a 15-min walkthrough
                   <ArrowRight className="h-4 w-4" strokeWidth={1.75} />
@@ -189,7 +201,9 @@ export function AccessModal({ isOpen, onClose }: AccessModalProps) {
             </div>
           </div>
         )}
-      </div>
-    </div>
+          </motion.div>
+        </motion.div>
+      )}
+    </AnimatePresence>
   );
 }
