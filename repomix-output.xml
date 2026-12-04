@@ -1,0 +1,2933 @@
+This file is a merged representation of the entire codebase, combined into a single document by Repomix.
+
+<file_summary>
+This section contains a summary of this file.
+
+<purpose>
+This file contains a packed representation of the entire repository's contents.
+It is designed to be easily consumable by AI systems for analysis, code review,
+or other automated processes.
+</purpose>
+
+<file_format>
+The content is organized as follows:
+1. This summary section
+2. Repository information
+3. Directory structure
+4. Repository files (if enabled)
+5. Multiple file entries, each consisting of:
+  - File path as an attribute
+  - Full contents of the file
+</file_format>
+
+<usage_guidelines>
+- This file should be treated as read-only. Any changes should be made to the
+  original repository files, not this packed version.
+- When processing this file, use the file path to distinguish
+  between different files in the repository.
+- Be aware that this file may contain sensitive information. Handle it with
+  the same level of security as you would the original repository.
+</usage_guidelines>
+
+<notes>
+- Some files may have been excluded based on .gitignore rules and Repomix's configuration
+- Binary files are not included in this packed representation. Please refer to the Repository Structure section for a complete list of file paths, including binary files
+- Files matching patterns in .gitignore are excluded
+- Files matching default ignore patterns are excluded
+- Files are sorted by Git change count (files with more changes are at the bottom)
+</notes>
+
+</file_summary>
+
+<directory_structure>
+public/
+  brand/
+    app-icon.svg
+    app-icon@2x.png
+    compact-lockup.png
+    compact-lockup.svg
+  screenshots/
+    audit.png
+    files.png
+    governance.png
+    overview.png
+    requests.png
+src/
+  components/
+    AccessModal.tsx
+    ArchitecturalProof.tsx
+    DemoVideoPlayer.tsx
+    EditorialChapters.tsx
+    FaqAndCta.tsx
+    HeroShowcase.tsx
+    InteractiveWorkbench.tsx
+    Navbar.tsx
+    SpecTable.tsx
+  data/
+    content.ts
+  hooks/
+    useReveal.ts
+  App.tsx
+  index.css
+  main.tsx
+DESIGN.md
+index.html
+package.json
+postcss.config.js
+tailwind.config.js
+tsconfig.json
+tsconfig.tsbuildinfo
+vite.config.ts
+</directory_structure>
+
+<files>
+This section contains the contents of the repository's files.
+
+<file path="public/brand/app-icon.svg">
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="48" height="48" rx="13" fill="#337973"/>
+<path d="M22.875 12.075C26.475 8.7 32.1 8.925 35.925 12.525C39.975 16.35 40.2 22.2 36.6 26.25L27.15 35.925C23.325 39.75 17.025 39.75 12.75 36.15C8.475 32.55 7.8 26.475 11.175 22.2C13.2 19.5 16.125 18.15 19.05 18.15C18.825 15.9 20.175 13.875 22.875 12.075ZM30.3 16.35C29.4 16.35 28.725 16.8 28.05 17.475L21.525 24.9L19.05 22.65C18.15 21.75 16.575 21.975 15.675 22.875C14.775 24 15 25.35 15.9 26.25L20.175 30.3C21.3 31.425 22.875 31.425 24 30.075L32.325 20.4C33.225 19.275 33 17.925 32.1 17.025C31.65 16.575 30.975 16.35 30.3 16.35Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+</svg>
+</file>
+
+<file path="public/brand/compact-lockup.svg">
+<svg width="240" height="40" viewBox="0 0 240 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M15 9.4C18.2 6.4 23.2 6.6 26.6 9.8C30.2 13.2 30.4 18.4 27.2 22L18.8 30.6C15.4 34 9.8 34 6 30.8C2.2 27.6 1.6 22.2 4.6 18.4C6.4 16 9 14.8 11.6 14.8C11.4 12.8 12.6 11 15 9.4ZM21.6 13.2C20.8 13.2 20.2 13.6 19.6 14.2L13.8 20.8L11.6 18.8C10.8 18 9.4 18.2 8.6 19C7.8 20 8 21.2 8.8 22L12.6 25.6C13.6 26.6 15 26.6 16 25.4L23.4 16.8C24.2 15.8 24 14.6 23.2 13.8C22.8 13.4 22.2 13.2 21.6 13.2Z" fill-rule="evenodd" clip-rule="evenodd" fill="#337973"/>
+<path d="M47.4091 26H43.2195V13.6364H47.4936C48.7211 13.6364 49.7756 13.8839 50.657 14.3789C51.5424 14.8699 52.2225 15.5762 52.6974 16.4979C53.1723 17.4195 53.4098 18.5223 53.4098 19.8061C53.4098 21.094 53.1703 22.2008 52.6914 23.1264C52.2165 24.0521 51.5303 24.7624 50.6328 25.2575C49.7393 25.7525 48.6648 26 47.4091 26ZM45.4592 24.0621H47.3004C48.1617 24.0621 48.8801 23.9052 49.4556 23.5913C50.0311 23.2733 50.4638 22.8004 50.7536 22.1726C51.0433 21.5407 51.1882 20.7519 51.1882 19.8061C51.1882 18.8603 51.0433 18.0755 50.7536 17.4517C50.4638 16.8239 50.0352 16.355 49.4677 16.0451C48.9042 15.7312 48.204 15.5742 47.3668 15.5742H45.4592V24.0621ZM55.5378 26V13.6364H60.1742C61.124 13.6364 61.9209 13.8134 62.5648 14.1676C63.2128 14.5218 63.7018 15.0088 64.0318 15.6286C64.3658 16.2443 64.5328 16.9446 64.5328 17.7294C64.5328 18.5223 64.3658 19.2266 64.0318 19.8423C63.6977 20.4581 63.2047 20.9431 62.5527 21.2972C61.9007 21.6474 61.0978 21.8224 60.144 21.8224H57.0712V19.9812H59.8422C60.3976 19.9812 60.8523 19.8846 61.2065 19.6914C61.5607 19.4982 61.8223 19.2326 61.9913 18.8945C62.1644 18.5565 62.2509 18.1681 62.2509 17.7294C62.2509 17.2907 62.1644 16.9044 61.9913 16.5703C61.8223 16.2363 61.5587 15.9767 61.2005 15.7915C60.8463 15.6024 60.3895 15.5078 59.8301 15.5078H57.7775V26H55.5378ZM70.6679 26H66.4782V13.6364H70.7524C71.9799 13.6364 73.0344 13.8839 73.9158 14.3789C74.8012 14.8699 75.4813 15.5762 75.9562 16.4979C76.4311 17.4195 76.6686 18.5223 76.6686 19.8061C76.6686 21.094 76.4291 22.2008 75.9502 23.1264C75.4753 24.0521 74.7891 24.7624 73.8916 25.2575C72.9981 25.7525 71.9236 26 70.6679 26ZM68.718 24.0621H70.5592C71.4205 24.0621 72.1389 23.9052 72.7144 23.5913C73.2899 23.2733 73.7226 22.8004 74.0123 22.1726C74.3021 21.5407 74.447 20.7519 74.447 19.8061C74.447 18.8603 74.3021 18.0755 74.0123 17.4517C73.7226 16.8239 73.2939 16.355 72.7265 16.0451C72.163 15.7312 71.4627 15.5742 70.6256 15.5742H68.718V24.0621ZM78.7966 26V13.6364H83.433C84.3828 13.6364 85.1797 13.8134 85.8236 14.1676C86.4716 14.5218 86.9606 15.0088 87.2906 15.6286C87.6246 16.2443 87.7916 16.9446 87.7916 17.7294C87.7916 18.5223 87.6246 19.2266 87.2906 19.8423C86.9565 20.4581 86.4635 20.9431 85.8115 21.2972C85.1595 21.6474 84.3566 21.8224 83.4028 21.8224H80.33V19.9812H83.1009C83.6563 19.9812 84.1111 19.8846 84.4653 19.6914C84.8195 19.4982 85.0811 19.2326 85.2501 18.8945C85.4231 18.5565 85.5097 18.1681 85.5097 17.7294C85.5097 17.2907 85.4231 16.9044 85.2501 16.5703C85.0811 16.2363 84.8174 15.9767 84.4593 15.7915C84.1051 15.6024 83.6483 15.5078 83.0889 15.5078H81.0363V26H78.7966ZM95.608 13.6364L98.8256 23.3679H98.9524L102.164 13.6364H104.627L100.268 26H97.5036L93.1509 13.6364H95.608ZM107.864 26.1871C107.277 26.1871 106.748 26.0825 106.277 25.8732C105.81 25.6599 105.44 25.346 105.166 24.9315C104.896 24.5169 104.761 24.0058 104.761 23.3981C104.761 22.8749 104.858 22.4422 105.051 22.1001C105.244 21.758 105.508 21.4844 105.842 21.2791C106.176 21.0739 106.552 20.9189 106.971 20.8143C107.394 20.7056 107.83 20.6271 108.281 20.5788C108.824 20.5225 109.265 20.4722 109.603 20.4279C109.941 20.3796 110.187 20.3072 110.34 20.2106C110.497 20.11 110.575 19.955 110.575 19.7457V19.7095C110.575 19.2547 110.44 18.9026 110.171 18.6531C109.901 18.4035 109.513 18.2788 109.005 18.2788C108.47 18.2788 108.046 18.3955 107.732 18.6289C107.422 18.8623 107.212 19.138 107.104 19.456L105.063 19.1662C105.224 18.6027 105.49 18.1319 105.86 17.7536C106.23 17.3712 106.683 17.0855 107.218 16.8963C107.754 16.7031 108.345 16.6065 108.993 16.6065C109.44 16.6065 109.885 16.6589 110.328 16.7635C110.77 16.8681 111.175 17.0412 111.541 17.2827C111.907 17.5201 112.201 17.8441 112.422 18.2546C112.648 18.6651 112.76 19.1783 112.76 19.794V26H110.66V24.7262H110.587C110.454 24.9838 110.267 25.2253 110.026 25.4506C109.788 25.672 109.488 25.8511 109.126 25.9879C108.768 26.1207 108.347 26.1871 107.864 26.1871ZM108.432 24.5813C108.871 24.5813 109.251 24.4948 109.573 24.3217C109.895 24.1446 110.142 23.9112 110.315 23.6214C110.493 23.3317 110.581 23.0157 110.581 22.6737V21.581C110.513 21.6373 110.396 21.6896 110.231 21.7379C110.07 21.7862 109.889 21.8285 109.688 21.8647C109.486 21.9009 109.287 21.9331 109.09 21.9613C108.893 21.9895 108.722 22.0136 108.577 22.0337C108.251 22.078 107.959 22.1504 107.701 22.2511C107.444 22.3517 107.241 22.4925 107.092 22.6737C106.943 22.8507 106.868 23.0801 106.868 23.3619C106.868 23.7643 107.015 24.0682 107.309 24.2734C107.603 24.4787 107.977 24.5813 108.432 24.5813ZM120.868 22.1001V16.7273H123.053V26H120.934V24.3519H120.838C120.629 24.8711 120.284 25.2957 119.805 25.6257C119.331 25.9557 118.745 26.1207 118.049 26.1207C117.441 26.1207 116.904 25.9859 116.437 25.7163C115.974 25.4426 115.612 25.0462 115.35 24.527C115.089 24.0038 114.958 23.3719 114.958 22.6314V16.7273H117.143V22.2933C117.143 22.8809 117.304 23.3478 117.626 23.6939C117.948 24.04 118.371 24.2131 118.894 24.2131C119.216 24.2131 119.528 24.1346 119.83 23.9776C120.131 23.8207 120.379 23.5872 120.572 23.2773C120.769 22.9634 120.868 22.571 120.868 22.1001ZM127.486 13.6364V26H125.301V13.6364H127.486ZM134.364 16.7273V18.4176H129.033V16.7273H134.364ZM130.349 14.5057H132.534V23.2109C132.534 23.5047 132.579 23.7301 132.667 23.8871C132.76 24.04 132.88 24.1446 133.029 24.201C133.178 24.2573 133.343 24.2855 133.524 24.2855C133.661 24.2855 133.786 24.2754 133.899 24.2553C134.015 24.2352 134.104 24.2171 134.164 24.201L134.533 25.9094C134.416 25.9497 134.249 25.994 134.032 26.0423C133.818 26.0906 133.557 26.1187 133.247 26.1268C132.699 26.1429 132.206 26.0604 131.768 25.8793C131.329 25.6941 130.981 25.4084 130.723 25.022C130.47 24.6357 130.345 24.1527 130.349 23.5732V14.5057Z" fill="#1B2626"/>
+</svg>
+</file>
+
+<file path="src/components/AccessModal.tsx">
+import { useState, useEffect, FormEvent } from 'react';
+import { X, Check, ArrowRight } from 'lucide-react';
+
+interface AccessModalProps {
+  isOpen: boolean;
+  onClose: () => void;
+}
+
+const ORG_TYPES = [
+  'Clinic / Diagnostics',
+  'D2C / E-Commerce',
+  'CA / Advisory Firm',
+  'HR / Payroll',
+  'SaaS / Tech SMB',
+  'Other',
+] as const;
+
+export function AccessModal({ isOpen, onClose }: AccessModalProps) {
+  const [orgType, setOrgType] = useState<string>(ORG_TYPES[0]);
+  const [email, setEmail] = useState('');
+  const [submitted, setSubmitted] = useState(false);
+  const [error, setError] = useState('');
+
+  useEffect(() => {
+    if (!isOpen) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [isOpen, onClose]);
+
+  if (!isOpen) return null;
+
+  const handleSubmit = (e: FormEvent) => {
+    e.preventDefault();
+    const trimmed = email.trim();
+    if (!trimmed || !trimmed.includes('@') || !trimmed.includes('.')) {
+      setError('Please enter a valid work email address.');
+      return;
+    }
+    setError('');
+    setSubmitted(true);
+  };
+
+  const mailtoHref = `mailto:founders@vigamai.com?subject=${encodeURIComponent(
+    `DPDP Vault Walkthrough Request — ${orgType}`
+  )}&body=${encodeURIComponent(
+    `Hello VIGAM Labs team,\n\nWe would like to request early access / a 15-minute walkthrough of DPDP Vault.\n\nOrganisation type: ${orgType}\nWork email: ${email || '(not entered)'}\n\nThank you.`
+  )}`;
+
+  const handleResetAndClose = () => {
+    setSubmitted(false);
+    setError('');
+    onClose();
+  };
+
+  return (
+    <div
+      className="fixed inset-0 z-50 flex items-center justify-center bg-black/30 p-4 backdrop-blur-sm"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="access-modal-title"
+      onClick={(e) => {
+        if (e.target === e.currentTarget) handleResetAndClose();
+      }}
+    >
+      <div className="frame-fade-in relative w-full max-w-[460px] rounded-2xl border border-black/[0.08] bg-white p-6 shadow-showcase sm:p-7">
+        <button
+          type="button"
+          onClick={handleResetAndClose}
+          aria-label="Close modal"
+          className="absolute right-4 top-4 inline-flex h-8 w-8 items-center justify-center rounded-full text-[#6E6E73] transition-colors hover:bg-[#ECEEEF] hover:text-[#1D1D1F]"
+        >
+          <X className="h-4 w-4" strokeWidth={1.75} />
+        </button>
+
+        {!submitted ? (
+          <>
+            <p className="text-[11.5px] font-semibold uppercase tracking-[0.06em] text-[#2F6F65]">
+              VIGAM Labs · Local Deployment
+            </p>
+            <h2
+              id="access-modal-title"
+              className="mt-1.5 text-[22px] font-semibold tracking-[-0.02em] text-[#1D1D1F]"
+            >
+              Request Early Access
+            </h2>
+            <p className="mt-1.5 text-[14.5px] leading-relaxed text-[#52555A]">
+              Book a 15-minute live walkthrough of the 8-file synthetic SMB workspace or request the Windows / macOS installer.
+            </p>
+
+            <form onSubmit={handleSubmit} className="mt-5 space-y-4" noValidate>
+              <div>
+                <span className="block text-[12px] font-semibold uppercase tracking-[0.05em] text-[#6E6E73]">
+                  Organisation Type
+                </span>
+                <div className="mt-2 grid grid-cols-2 gap-2">
+                  {ORG_TYPES.map((type) => {
+                    const active = orgType === type;
+                    return (
+                      <button
+                        key={type}
+                        type="button"
+                        onClick={() => setOrgType(type)}
+                        className={`rounded-xl border px-3 py-2 text-left text-[13px] font-medium transition-all duration-150 ${
+                          active
+                            ? 'border-[#C5DDD9] bg-[#E6F0EE] text-[#1D1D1F]'
+                            : 'border-black/[0.08] bg-[#F8F9FA] text-[#52555A] hover:border-black/[0.16]'
+                        }`}
+                      >
+                        {type}
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+
+              <div>
+                <label
+                  htmlFor="work-email"
+                  className="block text-[12px] font-semibold uppercase tracking-[0.05em] text-[#6E6E73]"
+                >
+                  Work Email
+                </label>
+                <input
+                  id="work-email"
+                  type="email"
+                  value={email}
+                  onChange={(e) => {
+                    setEmail(e.target.value);
+                    if (error) setError('');
+                  }}
+                  placeholder="aarti@company.in"
+                  autoComplete="email"
+                  className="mt-1.5 w-full rounded-xl border border-black/[0.12] bg-white px-3.5 py-2.5 text-[14.5px] text-[#1D1D1F] placeholder:text-[#6E6E73]/70 focus:border-[#2F6F65] focus:outline-none"
+                />
+                {error && <p className="mt-1.5 text-[12.5px] text-[#D93025]">{error}</p>}
+              </div>
+
+              <div className="pt-1">
+                <button
+                  type="submit"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#2F6F65] px-5 py-2.5 text-[14.5px] font-medium text-white transition-colors duration-200 hover:bg-[#255A52]"
+                >
+                  Book a 15-min Walkthrough
+                  <ArrowRight className="h-4 w-4" strokeWidth={1.75} />
+                </button>
+              </div>
+            </form>
+
+            <div className="mt-4 border-t border-black/[0.06] pt-3.5 text-center">
+              <a
+                href={mailtoHref}
+                className="text-[12.5px] font-medium text-[#52555A] underline decoration-black/20 underline-offset-4 hover:text-[#1D1D1F]"
+              >
+                Or open directly in your mail client (founders@vigamai.com)
+              </a>
+            </div>
+          </>
+        ) : (
+          <div className="py-2">
+            <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-[#C5DDD9] bg-[#E6F0EE] text-[#1F8B4C]">
+              <Check className="h-5 w-5" strokeWidth={2} />
+            </div>
+            <h2
+              id="access-modal-title"
+              className="mt-3 text-[20px] font-semibold tracking-[-0.015em] text-[#1D1D1F]"
+            >
+              Walkthrough details ready
+            </h2>
+            <p className="mt-2 text-[14.5px] leading-relaxed text-[#52555A]">
+              Recorded for <span className="font-medium text-[#1D1D1F]">{email}</span> ({orgType}). Because this marketing site runs statically with zero external analytics, click below to send your pre-filled request directly to our engineering desk.
+            </p>
+            <div className="mt-5 flex flex-col gap-2.5 sm:flex-row">
+              <a
+                href={mailtoHref}
+                className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-[#2F6F65] px-4 py-2.5 text-[14px] font-medium text-white transition-colors hover:bg-[#255A52]"
+              >
+                Send via Email
+                <ArrowRight className="h-4 w-4" strokeWidth={1.75} />
+              </a>
+              <button
+                type="button"
+                onClick={handleResetAndClose}
+                className="inline-flex items-center justify-center rounded-full bg-[#ECEEEF] px-4 py-2.5 text-[14px] font-medium text-[#1D1D1F] transition-colors hover:bg-black/[0.08]"
+              >
+                Done
+              </button>
+            </div>
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}
+</file>
+
+<file path="src/components/ArchitecturalProof.tsx">
+import { ARCHITECTURAL_PROOFS } from '../data/content';
+import { useReveal } from '../hooks/useReveal';
+
+export function ArchitecturalProof() {
+  const { ref, isVisible } = useReveal<HTMLElement>();
+
+  return (
+    <section
+      ref={ref}
+      aria-label="Architectural specifications"
+      className={`reveal-section border-y border-black/[0.08] bg-white py-14 ${
+        isVisible ? 'is-visible' : ''
+      }`}
+    >
+      <div className="mx-auto max-w-[1160px] px-6 sm:px-8">
+        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          {ARCHITECTURAL_PROOFS.map((item) => (
+            <div key={item.title} className="flex flex-col justify-between">
+              <div>
+                <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.06em] text-[#2F6F65]">
+                  {item.meta}
+                </p>
+                <h2 className="mt-2 text-[19px] font-semibold tracking-[-0.015em] text-[#1D1D1F]">
+                  {item.title}
+                </h2>
+                <p className="mt-2 text-[14.5px] leading-[1.6] text-[#52555A]">
+                  {item.description}
+                </p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+</file>
+
+<file path="src/components/DemoVideoPlayer.tsx">
+import { useEffect, useState } from 'react';
+import { Play, Pause, RotateCcw, ShieldCheck, FileSearch, Clock, Globe, Lock } from 'lucide-react';
+import { ShowcaseTabId } from '../data/content';
+
+interface DemoStep {
+  label: string;
+  caption: string;
+}
+
+interface DemoScript {
+  title: string;
+  totalSeconds: number;
+  steps: DemoStep[];
+}
+
+const DEMO_SCRIPTS: Record<ShowcaseTabId, DemoScript> = {
+  overview: {
+    title: 'Overview — Readiness & Exposure',
+    totalSeconds: 16,
+    steps: [
+      { label: 'Workspace Mounted', caption: 'DPDP Vault SQLite index active · 5 statutory controls evaluated' },
+      { label: '5 Controls Evaluated', caption: 'Sec 5, Sec 8(5), Sec 8(6), Sec 8(7), Sec 9, and Sec 11–14 scored' },
+      { label: 'Priority Queue', caption: 'Flagged 1 minor DOB (<18) in hr_kyc_master.xlsx for Sec 9 review' },
+      { label: 'Readiness Updated', caption: 'Compliance readiness climbs from 64% → 88% after local remediation' },
+    ],
+  },
+  files: {
+    title: 'Files — Discovery & Offline RapidOCR',
+    totalSeconds: 16,
+    steps: [
+      { label: 'Workspace Indexed', caption: 'Inspecting 8 local files across PDF, XLSX, CSV, DOCX, JSON, EML' },
+      { label: 'RapidOCR Extraction', caption: 'Extracting text from image-only scanned_kyc_photocopy.pdf locally' },
+      { label: 'Checksum Validation', caption: 'Verhoeff, Luhn, PAN-in-GSTIN, and 45+ NPCI UPI handles verified' },
+      { label: 'Pixel Redaction', caption: 'Coordinate-level redaction applied after AES-256 rollback snapshot' },
+    ],
+  },
+  requests: {
+    title: 'Requests — 90-Day DSAR & 72-Hr Breach Kit',
+    totalSeconds: 16,
+    steps: [
+      { label: 'DSAR Ticket Logged', caption: 'DSAR-2026-041 · Rohan Deshmukh · 88 days remaining in 90-day SLA' },
+      { label: 'Sec 11 Access Package', caption: 'Exporting filtered Data Principal summary without leaking third parties' },
+      { label: 'Sec 12 Coordinate Erasure', caption: 'Redacting Row 14 while preserving Riya Kulkarni’s shared HDFC0001234' },
+      { label: 'Rule 7 Breach Kit', caption: '72-hour DPBI notification packet generated with blast-radius tally' },
+    ],
+  },
+  governance: {
+    title: 'Governance — RoPA, Radar & 8-Language Notices',
+    totalSeconds: 16,
+    steps: [
+      { label: 'Auto-RoPA Built', caption: 'Mapped 4 local directories to statutory purposes and retention owners' },
+      { label: 'Retention Radar', caption: 'legacy_crm_dump_2022.json queued for Rule 8 48-hr pre-erasure notice' },
+      { label: 'Notice Studio', caption: 'Rendering Section 5 & Rule 3 notice in English, हिन्दी, தமிழ், मराठी…' },
+      { label: 'Offline Export', caption: 'Signed HTML & JSON notice bundle saved locally for DPO sign-off' },
+    ],
+  },
+  audit: {
+    title: 'Audit & Backups — Hash Chain & Crypto Shred',
+    totalSeconds: 16,
+    steps: [
+      { label: 'Rule 6 Log Active', caption: 'Appending remediation event to 1-year tamper-evident SQLite chain' },
+      { label: 'SHA-256 Verified', caption: 'Block #142 → #143 → #144 hash chain intact with zero gaps' },
+      { label: 'AES-256 Backup Vault', caption: 'Fernet encrypted rollback snapshot ready for 1-click Restore or Shred' },
+      { label: 'Ed25519 Certificate', caption: 'Cryptographically signed DPDP compliance proof exported locally' },
+    ],
+  },
+};
+
+interface DemoVideoPlayerProps {
+  tabId: ShowcaseTabId;
+  autoPlay?: boolean;
+  compact?: boolean;
+}
+
+export function DemoVideoPlayer({ tabId, autoPlay = true, compact = false }: DemoVideoPlayerProps) {
+  const script = DEMO_SCRIPTS[tabId];
+  const [isPlaying, setIsPlaying] = useState(autoPlay);
+  const [speed, setSpeed] = useState<1 | 1.5>(1);
+  const [elapsed, setElapsed] = useState(0);
+  const [mp4Available, setMp4Available] = useState(false);
+
+  useEffect(() => {
+    setElapsed(0);
+    setIsPlaying(autoPlay);
+  }, [tabId, autoPlay]);
+
+  useEffect(() => {
+    if (!isPlaying || mp4Available) return;
+    const intervalMs = 100;
+    const id = window.setInterval(() => {
+      setElapsed((prev) => {
+        const next = prev + (intervalMs / 1000) * speed;
+        return next >= script.totalSeconds ? 0 : next;
+      });
+    }, intervalMs);
+    return () => window.clearInterval(id);
+  }, [isPlaying, speed, script.totalSeconds, mp4Available]);
+
+  const stepDuration = script.totalSeconds / script.steps.length;
+  const activeStepIndex = Math.min(
+    script.steps.length - 1,
+    Math.floor(elapsed / stepDuration)
+  );
+  const activeStep = script.steps[activeStepIndex];
+  const progressPct = Math.min(100, (elapsed / script.totalSeconds) * 100);
+
+  const formatTime = (sec: number) => {
+    const s = Math.floor(sec);
+    return `00:${s < 10 ? `0${s}` : s}`;
+  };
+
+  return (
+    <div className="flex h-full w-full flex-col justify-between bg-[#F8F9FA]">
+      {/* Hidden probe for optional real MP4 recordings in public/demos/ */}
+      <video
+        key={tabId}
+        src={`/demos/${tabId}.mp4`}
+        className={mp4Available ? 'h-full w-full object-cover' : 'hidden'}
+        autoPlay
+        loop
+        muted
+        playsInline
+        controls
+        onLoadedData={() => setMp4Available(true)}
+        onError={() => setMp4Available(false)}
+      />
+
+      {!mp4Available && (
+        <>
+          {/* Simulated Desktop App Frame */}
+          <div className="flex flex-1 overflow-hidden">
+            {/* App Sidebar */}
+            {!compact && (
+              <aside className="hidden w-44 shrink-0 flex-col justify-between border-r border-black/[0.07] bg-[#F5F5F7] p-3 sm:flex">
+                <div>
+                  <div className="flex items-center gap-2 px-2 py-1.5">
+                    <img src="/brand/app-icon.svg" alt="" className="h-4 w-4 rounded" />
+                    <span className="text-[12px] font-semibold text-[#1D1D1F]">DPDP Vault</span>
+                  </div>
+                  <div className="mt-3 space-y-0.5 text-[11.5px]">
+                    {(
+                      [
+                        ['overview', 'Overview'],
+                        ['files', 'Files'],
+                        ['requests', 'Requests'],
+                        ['governance', 'Governance'],
+                        ['audit', 'Audit & Backups'],
+                      ] as const
+                    ).map(([id, label]) => {
+                      const active = id === tabId;
+                      return (
+                        <div
+                          key={id}
+                          className={`rounded-lg px-2.5 py-1.5 font-medium transition-colors ${
+                            active
+                              ? 'bg-[#E6F0EE] text-[#2F6F65]'
+                              : 'text-[#52555A]'
+                          }`}
+                        >
+                          {label}
+                        </div>
+                      );
+                    })}
+                  </div>
+                </div>
+                <div className="rounded-lg border border-black/[0.06] bg-white px-2.5 py-2">
+                  <p className="font-mono text-[10.5px] font-medium text-[#1D1D1F]">Aarti Kulkarni</p>
+                  <p className="mt-0.5 font-mono text-[10px] text-[#6E6E73]">Data Protection Officer</p>
+                </div>
+              </aside>
+            )}
+
+            {/* Main Animated Viewport */}
+            <div className="flex flex-1 flex-col justify-between bg-white p-4 sm:p-5">
+              {/* Top Bar inside App */}
+              <div className="flex flex-wrap items-center justify-between gap-2 border-b border-black/[0.06] pb-3">
+                <div>
+                  <span className="font-mono text-[10.5px] uppercase tracking-[0.06em] text-[#6E6E73]">
+                    {script.title} · {activeStepIndex + 1} / {script.steps.length}
+                  </span>
+                  <h4 className="text-[14px] font-semibold text-[#1D1D1F] sm:text-[15px]">
+                    {activeStep.label}
+                  </h4>
+                </div>
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-[#C5DDD9] bg-[#E6F0EE] px-2.5 py-0.5 font-mono text-[11px] font-medium text-[#2F6F65]">
+                  <span className="h-1.5 w-1.5 rounded-full bg-[#1F8B4C]" />
+                  {activeStep.caption.split('·')[0].trim()}
+                </span>
+              </div>
+
+              {/* Module-Specific Animated Scene */}
+              <div className="my-3 flex-1">
+                {tabId === 'overview' && <OverviewScene step={activeStepIndex} />}
+                {tabId === 'files' && <FilesScene step={activeStepIndex} />}
+                {tabId === 'requests' && <RequestsScene step={activeStepIndex} />}
+                {tabId === 'governance' && <GovernanceScene step={activeStepIndex} />}
+                {tabId === 'audit' && <AuditScene step={activeStepIndex} />}
+              </div>
+
+              {/* Step Caption */}
+              <div className="rounded-xl border border-black/[0.06] bg-[#F8F9FA] px-3.5 py-2 text-[12px] text-[#52555A]">
+                {activeStep.caption}
+              </div>
+            </div>
+          </div>
+
+          {/* Minimal Apple-Style Video Control Bar */}
+          <div className="border-t border-black/[0.08] bg-[#F5F5F7] px-3.5 py-2.5 sm:px-4">
+            <div className="flex items-center gap-3">
+              <button
+                type="button"
+                onClick={() => setIsPlaying((p) => !p)}
+                aria-label={isPlaying ? 'Pause preview' : 'Play preview'}
+                className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#2F6F65] text-white transition-colors hover:bg-[#255A52]"
+              >
+                {isPlaying ? (
+                  <Pause className="h-3.5 w-3.5" strokeWidth={2} />
+                ) : (
+                  <Play className="h-3.5 w-3.5 translate-x-[0.5px]" strokeWidth={2} />
+                )}
+              </button>
+
+              {/* Scrubber */}
+              <div className="flex flex-1 flex-col gap-1">
+                <div
+                  role="slider"
+                  aria-label="Demo timeline"
+                  aria-valuemin={0}
+                  aria-valuemax={script.totalSeconds}
+                  aria-valuenow={Math.round(elapsed)}
+                  tabIndex={0}
+                  onClick={(e) => {
+                    const rect = e.currentTarget.getBoundingClientRect();
+                    const ratio = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+                    setElapsed(ratio * script.totalSeconds);
+                  }}
+                  onKeyDown={(e) => {
+                    if (e.key === 'ArrowRight') {
+                      setElapsed((prev) => Math.min(script.totalSeconds, prev + 2));
+                    } else if (e.key === 'ArrowLeft') {
+                      setElapsed((prev) => Math.max(0, prev - 2));
+                    }
+                  }}
+                  className="relative h-1.5 cursor-pointer overflow-hidden rounded-full bg-black/[0.1]"
+                >
+                  <div
+                    className="h-full rounded-full bg-[#2F6F65] transition-all duration-100"
+                    style={{ width: `${progressPct}%` }}
+                  />
+                </div>
+                <div className="flex justify-between text-[10px] font-medium text-[#6E6E73]">
+                  {script.steps.map((s, idx) => (
+                    <button
+                      key={s.label}
+                      type="button"
+                      onClick={() => setElapsed(idx * stepDuration + 0.05)}
+                      className={`hidden truncate transition-colors sm:inline ${
+                        idx === activeStepIndex ? 'text-[#2F6F65] font-semibold' : 'hover:text-[#1D1D1F]'
+                      }`}
+                    >
+                      {idx + 1}. {s.label}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              <span className="shrink-0 font-mono text-[11px] text-[#52555A] tabular-nums">
+                {formatTime(elapsed)} / {formatTime(script.totalSeconds)}
+              </span>
+
+              <button
+                type="button"
+                onClick={() => setSpeed((s) => (s === 1 ? 1.5 : 1))}
+                className="shrink-0 rounded-full border border-black/[0.08] bg-white px-2 py-0.5 font-mono text-[11px] font-medium text-[#1D1D1F] hover:bg-[#ECEEEF]"
+                aria-label="Toggle playback speed"
+              >
+                {speed}x
+              </button>
+
+              <button
+                type="button"
+                onClick={() => {
+                  setElapsed(0);
+                  setIsPlaying(true);
+                }}
+                aria-label="Restart preview"
+                className="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-black/[0.08] bg-white text-[#52555A] hover:text-[#1D1D1F]"
+              >
+                <RotateCcw className="h-3.5 w-3.5" strokeWidth={1.75} />
+              </button>
+            </div>
+          </div>
+        </>
+      )}
+    </div>
+  );
+}
+
+function OverviewScene({ step }: { step: number }) {
+  const score = step === 0 ? 64 : step === 1 ? 72 : step === 2 ? 81 : 88;
+  return (
+    <div className="grid gap-3 sm:grid-cols-3">
+      <div className="rounded-xl border border-black/[0.07] bg-[#F8F9FA] p-3">
+        <div className="flex items-center justify-between">
+          <span className="text-[11px] font-semibold uppercase tracking-[0.05em] text-[#6E6E73]">
+            Readiness Score
+          </span>
+          <ShieldCheck className="h-4 w-4 text-[#2F6F65]" strokeWidth={1.75} />
+        </div>
+        <p className="mt-2 text-[26px] font-semibold tracking-tight text-[#1D1D1F] tabular-nums">
+          {score}%
+        </p>
+        <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-black/[0.08]">
+          <div
+            className="h-full rounded-full bg-[#2F6F65] transition-all duration-300"
+            style={{ width: `${score}%` }}
+          />
+        </div>
+      </div>
+
+      <div className="rounded-xl border border-black/[0.07] bg-[#F8F9FA] p-3">
+        <span className="text-[11px] font-semibold uppercase tracking-[0.05em] text-[#6E6E73]">
+          Priority Findings
+        </span>
+        <div className="mt-2 space-y-1.5 text-[11.5px]">
+          <div className="flex items-center justify-between">
+            <span className="text-[#52555A]">Sec 9 Minor DOB</span>
+            <span
+              className={`rounded-full px-2 py-0.5 font-mono text-[10px] ${
+                step >= 2
+                  ? 'bg-[#E9F6EE] text-[#1F8B4C]'
+                  : 'bg-[#FDECEC] text-[#D93025]'
+              }`}
+            >
+              {step >= 2 ? 'Flagged' : '1 Alert'}
+            </span>
+          </div>
+          <div className="flex items-center justify-between">
+            <span className="text-[#52555A]">Unredacted PANs</span>
+            <span className="font-mono text-[11px] font-medium text-[#1D1D1F] tabular-nums">
+              {step >= 3 ? '0 open' : '14 open'}
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div className="rounded-xl border border-black/[0.07] bg-[#F8F9FA] p-3">
+        <span className="text-[11px] font-semibold uppercase tracking-[0.05em] text-[#6E6E73]">
+          Rule 6 Audit Chain
+        </span>
+        <p className="mt-2 font-mono text-[12px] font-medium text-[#1F8B4C]">
+          SHA-256 Intact
+        </p>
+        <p className="mt-1 font-mono text-[10.5px] text-[#6E6E73]">
+          Ed25519 · 0 outbound calls
+        </p>
+      </div>
+    </div>
+  );
+}
+
+function FilesScene({ step }: { step: number }) {
+  const files = [
+    { name: 'hr_kyc_master.xlsx', detector: 'PAN + Sec 9 DOB', status: step >= 3 ? 'Masked' : '14 findings' },
+    { name: 'scanned_kyc_photocopy.pdf', detector: 'RapidOCR · Image PDF', status: step >= 1 ? 'OCR Complete' : 'Queued' },
+    { name: 'shopify_orders_export.csv', detector: 'Mobile + UPI + Email', status: step >= 2 ? 'Verified' : 'Scanning' },
+  ];
+  return (
+    <div className="space-y-2">
+      <div className="flex items-center justify-between rounded-lg border border-black/[0.07] bg-[#F8F9FA] px-3 py-1.5 font-mono text-[11px] text-[#52555A]">
+        <span className="flex items-center gap-1.5">
+          <FileSearch className="h-3.5 w-3.5 text-[#2F6F65]" strokeWidth={1.75} />
+          ~/Documents/SMB_Workspace
+        </span>
+        <span>{step >= 1 ? '8 / 8 files inspected' : 'Scanning…'}</span>
+      </div>
+      {files.map((f, i) => (
+        <div
+          key={f.name}
+          className={`flex items-center justify-between rounded-xl border px-3 py-2 text-[12px] transition-all ${
+            step === i
+              ? 'border-[#C5DDD9] bg-[#E6F0EE]/60'
+              : 'border-black/[0.06] bg-white'
+          }`}
+        >
+          <div>
+            <p className="font-mono font-medium text-[#1D1D1F]">{f.name}</p>
+            <p className="text-[11px] text-[#6E6E73]">{f.detector}</p>
+          </div>
+          <span className="rounded-full bg-[#ECEEEF] px-2.5 py-0.5 font-mono text-[10.5px] font-medium text-[#1D1D1F]">
+            {f.status}
+          </span>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function RequestsScene({ step }: { step: number }) {
+  return (
+    <div className="space-y-2.5">
+      <div className="flex items-center justify-between rounded-xl border border-black/[0.07] bg-[#F8F9FA] p-3">
+        <div>
+          <span className="font-mono text-[11px] font-semibold text-[#2F6F65]">DSAR-2026-041</span>
+          <p className="text-[13px] font-semibold text-[#1D1D1F]">Rohan Deshmukh · Sec 12 Erasure</p>
+        </div>
+        <span className="inline-flex items-center gap-1 rounded-full bg-[#FEF5E6] px-2.5 py-0.5 font-mono text-[11px] font-medium text-[#C97A00]">
+          <Clock className="h-3 w-3" strokeWidth={1.75} />
+          88d / 90d SLA
+        </span>
+      </div>
+      <div className="grid gap-2 sm:grid-cols-2">
+        <div className="rounded-xl border border-black/[0.07] p-2.5">
+          <span className="font-mono text-[10.5px] text-[#6E6E73]">Row 14 · Target Principal</span>
+          <p className="mt-1 font-mono text-[12px] font-medium text-[#1F8B4C]">
+            {step >= 2 ? 'HDFC0001234 → [REDACTED-DPDP]' : 'ABCPD4821K · HDFC0001234'}
+          </p>
+        </div>
+        <div className="rounded-xl border border-black/[0.07] p-2.5">
+          <span className="font-mono text-[10.5px] text-[#6E6E73]">Row 15 · Riya Kulkarni (Shared IFSC)</span>
+          <p className="mt-1 font-mono text-[12px] font-medium text-[#1D1D1F]">
+            HDFC0001234 · Preserved
+          </p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function GovernanceScene({ step }: { step: number }) {
+  const langs = ['English', 'हिन्दी', 'தமிழ்', 'मराठी'];
+  const activeLang = langs[step % langs.length];
+  return (
+    <div className="grid gap-2.5 sm:grid-cols-2">
+      <div className="rounded-xl border border-black/[0.07] bg-[#F8F9FA] p-3">
+        <div className="flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.05em] text-[#6E6E73]">
+          <Globe className="h-3.5 w-3.5 text-[#2F6F65]" strokeWidth={1.75} />
+          Sec 5 Notice Studio
+        </div>
+        <p className="mt-2 text-[13px] font-semibold text-[#1D1D1F]">
+          Active Language: {activeLang}
+        </p>
+        <p className="mt-1 text-[11.5px] text-[#52555A]">
+          Itemised purpose, DPO contact & withdrawal rights ready for offline export.
+        </p>
+      </div>
+      <div className="rounded-xl border border-black/[0.07] bg-[#F8F9FA] p-3">
+        <span className="text-[11px] font-semibold uppercase tracking-[0.05em] text-[#6E6E73]">
+          Retention Radar (Rule 8)
+        </span>
+        <p className="mt-2 font-mono text-[12px] font-medium text-[#C97A00]">
+          legacy_crm_dump_2022.json
+        </p>
+        <p className="mt-1 text-[11.5px] text-[#52555A]">
+          {step >= 1 ? '48-hour pre-erasure notice queued' : 'Age: 4 yrs · Schedule III review'}
+        </p>
+      </div>
+    </div>
+  );
+}
+
+function AuditScene({ step }: { step: number }) {
+  return (
+    <div className="space-y-2">
+      <div className="flex items-center justify-between rounded-xl border border-black/[0.07] bg-[#F8F9FA] p-3">
+        <div className="flex items-center gap-2">
+          <Lock className="h-4 w-4 text-[#2F6F65]" strokeWidth={1.75} />
+          <div>
+            <p className="text-[12.5px] font-semibold text-[#1D1D1F]">
+              Fernet AES-256 Vault Backup
+            </p>
+            <p className="font-mono text-[10.5px] text-[#6E6E73]">
+              snapshot_2026_12_04.vault · 1-click Restore or Shred
+            </p>
+          </div>
+        </div>
+        <span className="rounded-full bg-[#E9F6EE] px-2.5 py-0.5 font-mono text-[10.5px] font-medium text-[#1F8B4C]">
+          {step >= 2 ? 'Encrypted' : 'Ready'}
+        </span>
+      </div>
+      <div className="rounded-xl border border-black/[0.07] bg-white p-3 font-mono text-[11px] text-[#52555A]">
+        <div className="flex justify-between">
+          <span>SHA-256 Chain #144</span>
+          <span className="text-[#1F8B4C]">{step >= 1 ? 'VERIFIED' : 'CHECKING…'}</span>
+        </div>
+        <p className="mt-1 truncate text-[#1D1D1F]">
+          9f2a8c1e74d0b6a3...e4821f09c411 (Ed25519 signed)
+        </p>
+      </div>
+    </div>
+  );
+}
+</file>
+
+<file path="src/components/EditorialChapters.tsx">
+import { useState } from 'react';
+import { Play, Image as ImageIcon, CheckCircle2 } from 'lucide-react';
+import { EDITORIAL_CHAPTERS, EditorialChapter } from '../data/content';
+import { useReveal } from '../hooks/useReveal';
+import { DemoVideoPlayer } from './DemoVideoPlayer';
+
+export function EditorialChapters() {
+  return (
+    <section id="capabilities" className="py-20 lg:py-28">
+      <div className="mx-auto max-w-[1160px] space-y-24 px-6 sm:px-8 lg:space-y-32">
+        {EDITORIAL_CHAPTERS.map((chapter) => (
+          <ChapterRow key={chapter.id} chapter={chapter} />
+        ))}
+      </div>
+    </section>
+  );
+}
+
+function ChapterRow({ chapter }: { chapter: EditorialChapter }) {
+  const { ref, isVisible } = useReveal<HTMLElement>();
+  const [mode, setMode] = useState<'screenshot' | 'demo'>('screenshot');
+  const [imgError, setImgError] = useState(false);
+
+  return (
+    <article
+      ref={ref}
+      className={`reveal-section grid items-center gap-10 lg:grid-cols-12 lg:gap-12 ${
+        isVisible ? 'is-visible' : ''
+      }`}
+    >
+      {/* Editorial Copy (45% -> 5 cols) */}
+      <div className={`lg:col-span-5 ${chapter.reversed ? 'lg:order-2' : ''}`}>
+        <p className="font-mono text-[11.5px] font-semibold uppercase tracking-[0.06em] text-[#2F6F65]">
+          {chapter.eyebrow}
+        </p>
+        <h2 className="mt-3 text-[clamp(1.75rem,3vw,2.35rem)] font-semibold leading-[1.12] tracking-[-0.025em] text-[#1D1D1F]">
+          {chapter.heading}
+        </h2>
+
+        <div className="mt-4 space-y-3.5 text-[15.5px] leading-[1.6] text-[#52555A]">
+          {chapter.paragraphs.map((p, idx) => (
+            <p key={idx}>{p}</p>
+          ))}
+        </div>
+
+        {/* Restrained Technical Detail Strip */}
+        <div className="mt-6 border-t border-black/[0.07] pt-5">
+          {chapter.detailKind === 'formats' && chapter.formats && (
+            <div>
+              <span className="block text-[11px] font-semibold uppercase tracking-[0.06em] text-[#6E6E73]">
+                Supported Local Formats
+              </span>
+              <div className="mt-2.5 flex flex-wrap gap-1.5">
+                {chapter.formats.map((fmt) => (
+                  <span
+                    key={fmt}
+                    className="rounded-full border border-black/[0.08] bg-white px-2.5 py-1 font-mono text-[11.5px] font-medium text-[#1D1D1F]"
+                  >
+                    {fmt}
+                  </span>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {chapter.detailKind === 'timeline' && chapter.timelineSteps && (
+            <div className="grid gap-2.5 sm:grid-cols-3">
+              {chapter.timelineSteps.map((item, idx) => (
+                <div
+                  key={item.step}
+                  className="rounded-xl border border-black/[0.07] bg-white px-3 py-2.5"
+                >
+                  <span className="font-mono text-[10.5px] font-semibold text-[#2F6F65]">
+                    0{idx + 1}
+                  </span>
+                  <p className="mt-0.5 text-[12.5px] font-semibold text-[#1D1D1F]">
+                    {item.step}
+                  </p>
+                  <p className="mt-0.5 text-[11.5px] text-[#6E6E73]">{item.detail}</p>
+                </div>
+              ))}
+            </div>
+          )}
+
+          {chapter.detailKind === 'hashchain' && chapter.hashReadout && (
+            <div className="inline-flex items-center gap-2 rounded-xl border border-[#C5DDD9] bg-[#E6F0EE] px-3.5 py-2">
+              <CheckCircle2 className="h-4 w-4 shrink-0 text-[#1F8B4C]" strokeWidth={1.75} />
+              <span className="font-mono text-[12px] font-medium text-[#1D1D1F]">
+                {chapter.hashReadout}
+              </span>
+            </div>
+          )}
+        </div>
+      </div>
+
+      {/* Visual Frame (55% -> 7 cols) */}
+      <div className={`lg:col-span-7 ${chapter.reversed ? 'lg:order-1' : ''}`}>
+        <div className="overflow-hidden rounded-2xl border border-black/[0.08] bg-white shadow-card">
+          <div className="flex items-center justify-between border-b border-black/[0.06] bg-[#F8F9FA] px-4 py-2.5">
+            <span className="font-mono text-[11.5px] text-[#6E6E73]">
+              {chapter.demoTabId}.vault
+            </span>
+            <div className="inline-flex items-center gap-1 rounded-full bg-[#ECEEEF] p-0.5">
+              <button
+                type="button"
+                onClick={() => setMode('demo')}
+                className={`inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[11.5px] font-medium transition-all ${
+                  mode === 'demo'
+                    ? 'bg-white text-[#1D1D1F] shadow-pill'
+                    : 'text-[#52555A] hover:text-[#1D1D1F]'
+                }`}
+              >
+                <Play className="h-3 w-3 text-[#2F6F65]" strokeWidth={1.75} />
+                Interactive
+              </button>
+              <button
+                type="button"
+                onClick={() => setMode('screenshot')}
+                className={`inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[11.5px] font-medium transition-all ${
+                  mode === 'screenshot'
+                    ? 'bg-white text-[#1D1D1F] shadow-pill'
+                    : 'text-[#52555A] hover:text-[#1D1D1F]'
+                }`}
+              >
+                <ImageIcon className="h-3 w-3" strokeWidth={1.75} />
+                Screenshot
+              </button>
+            </div>
+          </div>
+
+          <div className="aspect-[16/10] w-full bg-[#F8F9FA]">
+            {mode === 'demo' ? (
+              <DemoVideoPlayer tabId={chapter.demoTabId} autoPlay={false} compact />
+            ) : !imgError ? (
+              <img
+                src={chapter.screenshotPath}
+                alt={chapter.screenshotAlt}
+                onError={() => setImgError(true)}
+                className="h-full w-full object-cover object-top"
+              />
+            ) : (
+              <div className="flex h-full w-full flex-col items-center justify-center p-6 text-center">
+                <div className="max-w-sm rounded-xl border border-black/[0.08] bg-white p-5">
+                  <p className="font-mono text-[12.5px] font-semibold text-[#1D1D1F]">
+                    public{chapter.screenshotPath}
+                  </p>
+                  <p className="mt-1.5 text-[12.5px] text-[#52555A]">
+                    1440×900 @2x screenshot placeholder. Switch to <span className="font-medium text-[#1D1D1F]">Interactive</span> to inspect the workflow.
+                  </p>
+                </div>
+              </div>
+            )}
+          </div>
+        </div>
+      </div>
+    </article>
+  );
+}
+</file>
+
+<file path="src/components/FaqAndCta.tsx">
+import { useState } from 'react';
+import { ChevronDown } from 'lucide-react';
+import { FAQ_ITEMS, SANDBOX_FILES } from '../data/content';
+import { useReveal } from '../hooks/useReveal';
+
+interface FaqAndCtaProps {
+  onOpenAccess: () => void;
+}
+
+export function FaqAndCta({ onOpenAccess }: FaqAndCtaProps) {
+  const { ref: faqRef, isVisible: faqVisible } = useReveal();
+  const { ref: ctaRef, isVisible: ctaVisible } = useReveal();
+  const [openIndex, setOpenIndex] = useState<number | null>(0);
+
+  return (
+    <>
+      {/* Sandbox & FAQ */}
+      <section id="faq" className="py-20 lg:py-28">
+        <div
+          ref={faqRef}
+          className={`reveal-section mx-auto max-w-[1160px] px-6 sm:px-8 ${
+            faqVisible ? 'is-visible' : ''
+          }`}
+        >
+          {/* Compact 8-File Sandbox Callout Strip */}
+          <div className="rounded-2xl border border-black/[0.08] bg-white p-6 shadow-card sm:p-8">
+            <div className="flex flex-col justify-between gap-4 lg:flex-row lg:items-center">
+              <div>
+                <p className="font-mono text-[11.5px] font-semibold uppercase tracking-[0.06em] text-[#2F6F65]">
+                  Built-In Evaluation Sandbox
+                </p>
+                <h2 className="mt-1.5 text-[22px] font-semibold tracking-[-0.015em] text-[#1D1D1F]">
+                  1-click 8-file synthetic Indian SMB workspace.
+                </h2>
+                <p className="mt-1.5 max-w-[62ch] text-[14.5px] leading-[1.6] text-[#52555A]">
+                  Evaluate discovery, offline RapidOCR, minor DOB flagging, coordinate-scoped redaction, and Ed25519 audit proof safely before scanning production folders.
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={onOpenAccess}
+                className="shrink-0 self-start rounded-full bg-[#ECEEEF] px-4 py-2 text-[13.5px] font-medium text-[#1D1D1F] transition-colors hover:bg-black/[0.08] lg:self-center"
+              >
+                Try the Sandbox
+              </button>
+            </div>
+
+            <div className="mt-6 grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
+              {SANDBOX_FILES.map((file) => (
+                <div
+                  key={file.name}
+                  className="rounded-xl border border-black/[0.06] bg-[#F8F9FA] px-3.5 py-2.5"
+                >
+                  <p className="truncate font-mono text-[12px] font-medium text-[#1D1D1F]">
+                    {file.name}
+                  </p>
+                  <span className="mt-1 inline-block font-mono text-[11px] text-[#6E6E73]">
+                    {file.tag}
+                  </span>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Accordion FAQ */}
+          <div className="mx-auto mt-16 max-w-[740px]">
+            <h2 className="text-center text-[clamp(1.75rem,3vw,2.35rem)] font-semibold leading-[1.15] tracking-[-0.025em] text-[#1D1D1F]">
+              Frequently asked questions
+            </h2>
+
+            <div className="mt-8 divide-y divide-black/[0.08] rounded-2xl border border-black/[0.08] bg-white px-5 sm:px-7">
+              {FAQ_ITEMS.map((item, idx) => {
+                const isOpen = openIndex === idx;
+                return (
+                  <div key={item.question} className="py-4 sm:py-5">
+                    <button
+                      type="button"
+                      aria-expanded={isOpen}
+                      onClick={() => setOpenIndex(isOpen ? null : idx)}
+                      className="flex w-full items-center justify-between gap-4 text-left"
+                    >
+                      <span className="text-[15.5px] font-semibold text-[#1D1D1F]">
+                        {item.question}
+                      </span>
+                      <ChevronDown
+                        className={`h-4 w-4 shrink-0 text-[#6E6E73] transition-transform duration-200 ${
+                          isOpen ? 'rotate-180' : ''
+                        }`}
+                        strokeWidth={1.75}
+                      />
+                    </button>
+                    {isOpen && (
+                      <p className="frame-fade-in mt-3 pr-6 text-[14.5px] leading-[1.65] text-[#52555A]">
+                        {item.answer}
+                      </p>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Quiet Closing CTA */}
+      <section className="pb-20 lg:pb-28">
+        <div
+          ref={ctaRef}
+          className={`reveal-section mx-auto max-w-[1160px] px-6 sm:px-8 ${
+            ctaVisible ? 'is-visible' : ''
+          }`}
+        >
+          <div className="rounded-2xl border border-black/[0.08] bg-white px-6 py-12 text-center shadow-card sm:px-12 sm:py-16">
+            <h2 className="mx-auto max-w-[24ch] text-[clamp(1.75rem,3vw,2.5rem)] font-semibold leading-[1.15] tracking-[-0.025em] text-[#1D1D1F]">
+              Start with the 8-file demo workspace. Move to your folders when ready.
+            </h2>
+            <p className="mx-auto mt-3.5 max-w-[50ch] text-[16px] leading-[1.55] text-[#52555A]">
+              No cloud account, no data sharing agreement required to test.
+            </p>
+            <div className="mt-7 flex flex-wrap items-center justify-center gap-4">
+              <button
+                type="button"
+                onClick={onOpenAccess}
+                className="rounded-full bg-[#2F6F65] px-6 py-3 text-[14.5px] font-medium text-white transition-colors duration-200 hover:bg-[#255A52]"
+              >
+                Book a 15-min Walkthrough
+              </button>
+              <a
+                href="mailto:founders@vigamai.com"
+                className="text-[14px] font-medium text-[#52555A] underline decoration-black/20 underline-offset-4 transition-colors hover:text-[#1D1D1F]"
+              >
+                founders@vigamai.com
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Minimal Footer */}
+      <footer className="border-t border-black/[0.08] bg-[#F5F5F7] py-8">
+        <div className="mx-auto flex max-w-[1160px] flex-col items-start justify-between gap-4 px-6 text-[13px] text-[#6E6E73] sm:flex-row sm:items-center sm:px-8">
+          <p className="font-medium text-[#1D1D1F]">
+            DPDP Vault <span className="font-normal text-[#6E6E73]">— A VIGAM Labs product</span>
+          </p>
+
+          <nav aria-label="Footer" className="flex flex-wrap items-center gap-6">
+            <a href="#overview" className="transition-colors hover:text-[#1D1D1F]">
+              Overview
+            </a>
+            <a href="#dpdp-coverage" className="transition-colors hover:text-[#1D1D1F]">
+              DPDP Coverage
+            </a>
+            <a href="#faq" className="transition-colors hover:text-[#1D1D1F]">
+              FAQ
+            </a>
+            <a href="mailto:founders@vigamai.com" className="transition-colors hover:text-[#1D1D1F]">
+              Contact
+            </a>
+          </nav>
+        </div>
+      </footer>
+    </>
+  );
+}
+</file>
+
+<file path="src/components/HeroShowcase.tsx">
+import { useState } from 'react';
+import { Play, Image as ImageIcon, ArrowDown } from 'lucide-react';
+import { SHOWCASE_TABS, ShowcaseTabId } from '../data/content';
+import { DemoVideoPlayer } from './DemoVideoPlayer';
+
+interface HeroShowcaseProps {
+  onOpenAccess: () => void;
+}
+
+export function HeroShowcase({ onOpenAccess }: HeroShowcaseProps) {
+  const [activeTab, setActiveTab] = useState<ShowcaseTabId>('overview');
+  const [viewMode, setViewMode] = useState<'demo' | 'screenshot'>('screenshot');
+  const [brokenImages, setBrokenImages] = useState<Record<string, boolean>>({});
+
+  const currentTab = SHOWCASE_TABS.find((t) => t.id === activeTab) ?? SHOWCASE_TABS[0];
+  const isImageBroken = Boolean(brokenImages[currentTab.id]);
+
+  return (
+    <section id="overview" className="pt-16 pb-20 lg:pt-24 lg:pb-28">
+      <div className="mx-auto max-w-[1160px] px-6 sm:px-8">
+        {/* Centred Editorial Header */}
+        <div className="mx-auto max-w-[740px] text-center">
+          <h1 className="text-[clamp(2.5rem,5vw,4rem)] font-bold leading-[1.06] tracking-[-0.035em] text-[#1D1D1F]">
+            DPDP compliance that never leaves your desk.
+          </h1>
+
+          <p className="mx-auto mt-5 max-w-[62ch] text-[clamp(1.0625rem,1.6vw,1.25rem)] leading-[1.55] text-[#52555A]">
+            Discover Indian personal data across local PDFs, Excel HR sheets, scanned KYC copies, and legacy exports—then redact, fulfil DSARs, and generate audit proof without uploading a single file to the cloud.
+          </p>
+
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
+            <button
+              type="button"
+              onClick={onOpenAccess}
+              className="rounded-full bg-[#2F6F65] px-6 py-3 text-[14.5px] font-medium text-white transition-colors duration-200 hover:bg-[#255A52]"
+            >
+              Request Early Access
+            </button>
+            <a
+              href="#capabilities"
+              className="inline-flex items-center gap-1.5 rounded-full bg-[#ECEEEF] px-5 py-3 text-[14.5px] font-medium text-[#1D1D1F] transition-colors duration-200 hover:bg-black/[0.08]"
+            >
+              See how it works
+              <ArrowDown className="h-4 w-4" strokeWidth={1.75} />
+            </a>
+          </div>
+        </div>
+
+        {/* Interactive App Showcase */}
+        <div className="mt-12 lg:mt-16">
+          {/* Segmented Controls Row */}
+          <div className="flex flex-col items-center justify-between gap-3 sm:flex-row">
+            {/* 5 App View Tabs */}
+            <div
+              role="tablist"
+              aria-label="DPDP Vault application views"
+              className="inline-flex max-w-full flex-wrap items-center justify-center gap-1 rounded-full bg-[#ECEEEF] p-1"
+            >
+              {SHOWCASE_TABS.map((tab) => {
+                const selected = tab.id === activeTab;
+                return (
+                  <button
+                    key={tab.id}
+                    type="button"
+                    role="tab"
+                    aria-selected={selected}
+                    onClick={() => setActiveTab(tab.id)}
+                    className={`rounded-full px-3.5 py-1.5 text-[13px] font-medium transition-all duration-200 ${
+                      selected
+                        ? 'bg-white text-[#1D1D1F] shadow-pill'
+                        : 'text-[#52555A] hover:text-[#1D1D1F]'
+                    }`}
+                  >
+                    {tab.label}
+                  </button>
+                );
+              })}
+            </div>
+
+            {/* Demo Video vs Static Screenshot Toggle */}
+            <div
+              role="group"
+              aria-label="Showcase display mode"
+              className="inline-flex items-center gap-1 rounded-full bg-[#ECEEEF] p-1"
+            >
+              <button
+                type="button"
+                onClick={() => setViewMode('demo')}
+                className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[12.5px] font-medium transition-all duration-200 ${
+                  viewMode === 'demo'
+                    ? 'bg-white text-[#1D1D1F] shadow-pill'
+                    : 'text-[#52555A] hover:text-[#1D1D1F]'
+                }`}
+              >
+                <Play className="h-3.5 w-3.5 text-[#2F6F65]" strokeWidth={1.75} />
+                Interactive Preview
+              </button>
+              <button
+                type="button"
+                onClick={() => setViewMode('screenshot')}
+                className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[12.5px] font-medium transition-all duration-200 ${
+                  viewMode === 'screenshot'
+                    ? 'bg-white text-[#1D1D1F] shadow-pill'
+                    : 'text-[#52555A] hover:text-[#1D1D1F]'
+                }`}
+              >
+                <ImageIcon className="h-3.5 w-3.5" strokeWidth={1.75} />
+                Screenshot
+              </button>
+            </div>
+          </div>
+
+          {/* 16:10 Crisp Light-Framed Showcase */}
+          <div className="mt-5 overflow-hidden rounded-[20px] border border-black/[0.08] bg-white shadow-showcase">
+            {/* Minimal Window Title Bar */}
+            <div className="flex h-10 items-center justify-between border-b border-black/[0.06] bg-[#F8F9FA] px-4">
+              <div className="flex items-center gap-2">
+                <span className="h-2.5 w-2.5 rounded-full bg-black/[0.12]" aria-hidden="true" />
+                <span className="h-2.5 w-2.5 rounded-full bg-black/[0.12]" aria-hidden="true" />
+                <span className="h-2.5 w-2.5 rounded-full bg-black/[0.12]" aria-hidden="true" />
+              </div>
+              <span className="font-mono text-[11.5px] text-[#6E6E73]">
+                {currentTab.windowTitle}
+              </span>
+              <span className="w-10" aria-hidden="true" />
+            </div>
+
+            <div
+              key={`${activeTab}-${viewMode}`}
+              className="frame-fade-in relative aspect-[16/10] w-full bg-[#F8F9FA]"
+            >
+              {viewMode === 'demo' ? (
+                <DemoVideoPlayer tabId={activeTab} autoPlay />
+              ) : !isImageBroken ? (
+                <img
+                  src={currentTab.screenshotPath}
+                  alt={currentTab.windowTitle}
+                  onError={() =>
+                    setBrokenImages((prev) => ({ ...prev, [currentTab.id]: true }))
+                  }
+                  className="h-full w-full object-cover object-top"
+                />
+              ) : (
+                <div className="flex h-full w-full flex-col items-center justify-center p-6 text-center">
+                  <div className="max-w-md rounded-2xl border border-black/[0.08] bg-white p-6 shadow-card">
+                    <span className="inline-block rounded-full border border-[#C5DDD9] bg-[#E6F0EE] px-3 py-1 font-mono text-[11px] font-medium text-[#2F6F65]">
+                      Screenshot Slot Ready
+                    </span>
+                    <p className="mt-3 font-mono text-[13px] font-semibold text-[#1D1D1F]">
+                      public{currentTab.screenshotPath}
+                    </p>
+                    <p className="mt-1.5 text-[13px] leading-relaxed text-[#52555A]">
+                      Expected light-mode capture at <span className="font-mono">{currentTab.expectedDimensions}</span>. Switch to <span className="font-medium text-[#1D1D1F]">Interactive Preview</span> above to inspect the workflow.
+                    </p>
+                  </div>
+                </div>
+              )}
+            </div>
+          </div>
+
+          <p className="mt-4 text-center text-[13.5px] text-[#6E6E73]">{currentTab.caption}</p>
+        </div>
+      </div>
+    </section>
+  );
+}
+</file>
+
+<file path="src/components/InteractiveWorkbench.tsx">
+import { useState } from 'react';
+import {
+  REMEDIATION_STRATEGIES,
+  PRIMARY_RECORD_FIELDS,
+  NEIGHBOR_RECORD_FIELDS,
+  NOTICE_TRANSLATIONS,
+  RemediationStrategy,
+  NoticeLangCode,
+} from '../data/content';
+import { useReveal } from '../hooks/useReveal';
+
+export function InteractiveWorkbench() {
+  const { ref, isVisible } = useReveal();
+  const [workbenchMode, setWorkbenchMode] = useState<'remediation' | 'notices'>('remediation');
+  const [strategy, setStrategy] = useState<RemediationStrategy>('mask');
+  const [showCoordinateNeighbor, setShowCoordinateNeighbor] = useState(true);
+  const [lang, setLang] = useState<NoticeLangCode>('hi');
+
+  const activeStrategyMeta =
+    REMEDIATION_STRATEGIES.find((s) => s.id === strategy) ?? REMEDIATION_STRATEGIES[0];
+  const activeNotice =
+    NOTICE_TRANSLATIONS.find((n) => n.code === lang) ?? NOTICE_TRANSLATIONS[0];
+
+  return (
+    <section className="py-20 lg:py-28">
+      <div
+        ref={ref}
+        className={`reveal-section mx-auto max-w-[1160px] px-6 sm:px-8 ${
+          isVisible ? 'is-visible' : ''
+        }`}
+      >
+        <div className="mx-auto max-w-[740px] text-center">
+          <p className="font-mono text-[11.5px] font-semibold uppercase tracking-[0.06em] text-[#2F6F65]">
+            Interactive Workbench
+          </p>
+          <h2 className="mt-3 text-[clamp(1.875rem,3.2vw,2.75rem)] font-semibold leading-[1.12] tracking-[-0.025em] text-[#1D1D1F]">
+            Inspect transformations before touching a file.
+          </h2>
+          <p className="mx-auto mt-3.5 max-w-[60ch] text-[16px] leading-[1.55] text-[#52555A]">
+            Test DPDP Vault’s deterministic remediation modes and 8-language Section 5 notice engine directly below.
+          </p>
+        </div>
+
+        {/* Single Elevated White Card */}
+        <div className="mt-10 rounded-2xl border border-black/[0.08] bg-white p-5 shadow-card sm:p-8">
+          {/* Top Mode Toggle */}
+          <div className="flex flex-col items-start justify-between gap-4 border-b border-black/[0.06] pb-6 sm:flex-row sm:items-center">
+            <div
+              role="tablist"
+              aria-label="Workbench mode"
+              className="inline-flex flex-wrap gap-1 rounded-full bg-[#ECEEEF] p-1"
+            >
+              <button
+                type="button"
+                role="tab"
+                aria-selected={workbenchMode === 'remediation'}
+                onClick={() => setWorkbenchMode('remediation')}
+                className={`rounded-full px-4 py-1.5 text-[13px] font-medium transition-all duration-200 ${
+                  workbenchMode === 'remediation'
+                    ? 'bg-white text-[#1D1D1F] shadow-pill'
+                    : 'text-[#52555A] hover:text-[#1D1D1F]'
+                }`}
+              >
+                Remediation Strategy Switcher
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={workbenchMode === 'notices'}
+                onClick={() => setWorkbenchMode('notices')}
+                className={`rounded-full px-4 py-1.5 text-[13px] font-medium transition-all duration-200 ${
+                  workbenchMode === 'notices'
+                    ? 'bg-white text-[#1D1D1F] shadow-pill'
+                    : 'text-[#52555A] hover:text-[#1D1D1F]'
+                }`}
+              >
+                Multilingual Notice Studio
+              </button>
+            </div>
+
+            <span className="font-mono text-[11.5px] text-[#6E6E73]">
+              {workbenchMode === 'remediation'
+                ? 'Dry-run diff preview · Coordinate-scoped'
+                : 'Section 5 & Rule 3 · 8 offline languages'}
+            </span>
+          </div>
+
+          {workbenchMode === 'remediation' ? (
+            <div className="frame-fade-in mt-6">
+              {/* Strategy Pills + Coordinate Toggle */}
+              <div className="flex flex-col justify-between gap-4 lg:flex-row lg:items-center">
+                <div
+                  role="group"
+                  aria-label="Remediation strategy"
+                  className="inline-flex flex-wrap gap-1 rounded-full bg-[#ECEEEF] p-1"
+                >
+                  {REMEDIATION_STRATEGIES.map((item) => {
+                    const active = item.id === strategy;
+                    return (
+                      <button
+                        key={item.id}
+                        type="button"
+                        onClick={() => setStrategy(item.id)}
+                        className={`rounded-full px-3.5 py-1.5 text-[12.5px] font-medium transition-all duration-200 ${
+                          active
+                            ? 'bg-white text-[#1D1D1F] shadow-pill'
+                            : 'text-[#52555A] hover:text-[#1D1D1F]'
+                        }`}
+                      >
+                        {item.label}
+                      </button>
+                    );
+                  })}
+                </div>
+
+                <label className="inline-flex cursor-pointer items-center gap-2.5 text-[13px] font-medium text-[#1D1D1F]">
+                  <input
+                    type="checkbox"
+                    checked={showCoordinateNeighbor}
+                    onChange={(e) => setShowCoordinateNeighbor(e.target.checked)}
+                    className="h-4 w-4 rounded border-black/20 accent-[#2F6F65]"
+                  />
+                  <span>Show coordinate-scoped neighbor row (shared IFSC)</span>
+                </label>
+              </div>
+
+              <p className="mt-3 text-[13.5px] text-[#52555A]">{activeStrategyMeta.description}</p>
+
+              {/* Tabular SMB Record */}
+              <div className="mt-5 overflow-x-auto rounded-xl border border-black/[0.08]">
+                <table className="w-full min-w-[640px] border-collapse text-left">
+                  <thead>
+                    <tr className="border-b border-black/[0.08] bg-[#F8F9FA] text-[11.5px] font-semibold uppercase tracking-[0.06em] text-[#6E6E73]">
+                      <th className="px-4 py-3">Field</th>
+                      <th className="px-4 py-3">Detector</th>
+                      <th className="px-4 py-3">Original (Row 14)</th>
+                      <th className="px-4 py-3">Transformed Output</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-black/[0.05] text-[13.5px]">
+                    {PRIMARY_RECORD_FIELDS.map((field) => {
+                      const original = field.values.original;
+                      const next = field.values[strategy];
+                      const changed = strategy !== 'original';
+                      return (
+                        <tr key={field.key} className="bg-white">
+                          <td className="px-4 py-3 font-medium text-[#1D1D1F]">{field.label}</td>
+                          <td className="px-4 py-3 font-mono text-[12px] text-[#6E6E73]">
+                            {field.detector}
+                          </td>
+                          <td className="px-4 py-3 font-mono text-[12.5px] tabular-nums">
+                            <span
+                              className={
+                                changed
+                                  ? 'text-[#D93025] line-through decoration-[#D93025]/60'
+                                  : 'text-[#1D1D1F]'
+                              }
+                            >
+                              {original}
+                            </span>
+                          </td>
+                          <td className="px-4 py-3 font-mono text-[12.5px] font-medium tabular-nums">
+                            <span
+                              className={`inline-block rounded-md px-2 py-0.5 transition-colors duration-200 ${
+                                changed
+                                  ? 'bg-[#E9F6EE] text-[#1F8B4C]'
+                                  : 'bg-[#F8F9FA] text-[#1D1D1F]'
+                              }`}
+                            >
+                              {next}
+                            </span>
+                          </td>
+                        </tr>
+                      );
+                    })}
+                  </tbody>
+                </table>
+              </div>
+
+              {/* Coordinate-Scoped Neighbor Row */}
+              {showCoordinateNeighbor && (
+                <div className="frame-fade-in mt-4 rounded-xl border border-[#C5DDD9] bg-[#E6F0EE]/55 p-4">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <p className="text-[13px] font-semibold text-[#1D1D1F]">
+                      Row 15 · Riya Kulkarni (Unrelated Employee Sharing <span className="font-mono">HDFC0001234</span>)
+                    </p>
+                    <span className="rounded-full bg-white px-2.5 py-0.5 font-mono text-[11px] font-medium text-[#2F6F65]">
+                      Coordinate-Scoped · Untouched
+                    </span>
+                  </div>
+                  <div className="mt-3 grid gap-3 sm:grid-cols-3">
+                    {NEIGHBOR_RECORD_FIELDS.map((field) => (
+                      <div
+                        key={field.key}
+                        className="rounded-lg border border-black/[0.06] bg-white px-3 py-2"
+                      >
+                        <span className="block text-[11px] font-medium text-[#6E6E73]">
+                          {field.label} · {field.detector}
+                        </span>
+                        <span className="mt-0.5 block font-mono text-[12.5px] font-medium text-[#1D1D1F] tabular-nums">
+                          {field.values[strategy]}
+                        </span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              <p className="mt-4 text-[12.5px] text-[#6E6E73]">
+                Coordinate-scoped redaction targets exact row, cell, or PDF bounding-box coordinates—never blind global find-and-replace—after writing an AES-256 dry-run rollback snapshot.
+              </p>
+            </div>
+          ) : (
+            <div className="frame-fade-in mt-6">
+              {/* 8 Language Pills */}
+              <div
+                role="tablist"
+                aria-label="Privacy notice language"
+                className="flex flex-wrap gap-1.5"
+              >
+                {NOTICE_TRANSLATIONS.map((item) => {
+                  const active = item.code === lang;
+                  return (
+                    <button
+                      key={item.code}
+                      type="button"
+                      role="tab"
+                      aria-selected={active}
+                      onClick={() => setLang(item.code)}
+                      className={`rounded-full border px-3.5 py-1.5 text-[13px] font-medium transition-all duration-150 ${
+                        active
+                          ? 'border-[#C5DDD9] bg-[#E6F0EE] text-[#1D1D1F]'
+                          : 'border-black/[0.08] bg-[#F8F9FA] text-[#52555A] hover:border-black/[0.16] hover:text-[#1D1D1F]'
+                      }`}
+                    >
+                      {item.nativeLabel}
+                    </button>
+                  );
+                })}
+              </div>
+
+              {/* Live Section 5 Notice Preview */}
+              <div
+                key={activeNotice.code}
+                className="frame-fade-in mt-5 rounded-xl border border-black/[0.08] bg-[#F8F9FA] p-5 sm:p-6"
+              >
+                <div className="flex flex-wrap items-center justify-between gap-2 border-b border-black/[0.06] pb-3.5">
+                  <span className="rounded-full border border-[#C5DDD9] bg-[#E6F0EE] px-2.5 py-0.5 font-mono text-[11px] font-medium text-[#2F6F65]">
+                    {activeNotice.badge}
+                  </span>
+                  <span className="font-mono text-[11.5px] text-[#6E6E73]">
+                    Offline HTML / JSON Export
+                  </span>
+                </div>
+
+                <h3 className="mt-4 text-[19px] font-semibold tracking-[-0.01em] text-[#1D1D1F]">
+                  {activeNotice.heading}
+                </h3>
+                <p className="mt-2.5 max-w-[65ch] text-[14.5px] leading-[1.65] text-[#52555A]">
+                  {activeNotice.intro}
+                </p>
+
+                <div className="mt-5 grid gap-4 sm:grid-cols-2">
+                  <div className="rounded-xl border border-black/[0.06] bg-white p-4">
+                    <p className="text-[11.5px] font-semibold uppercase tracking-[0.05em] text-[#6E6E73]">
+                      {activeNotice.categoriesHeading}
+                    </p>
+                    <ul className="mt-2.5 space-y-1.5 text-[13.5px] text-[#1D1D1F]">
+                      {activeNotice.categories.map((cat) => (
+                        <li key={cat} className="flex items-center gap-2">
+                          <span className="h-1.5 w-1.5 rounded-full bg-[#2F6F65]" aria-hidden="true" />
+                          <span>{cat}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  <div className="rounded-xl border border-black/[0.06] bg-white p-4">
+                    <p className="text-[11.5px] font-semibold uppercase tracking-[0.05em] text-[#6E6E73]">
+                      {activeNotice.rightsHeading}
+                    </p>
+                    <p className="mt-2 text-[13.5px] leading-[1.6] text-[#52555A]">
+                      {activeNotice.rightsSummary}
+                    </p>
+                  </div>
+                </div>
+
+                <div className="mt-4 rounded-lg border border-black/[0.06] bg-white px-3.5 py-2.5 font-mono text-[12px] text-[#1D1D1F]">
+                  {activeNotice.dpoLabel}
+                </div>
+              </div>
+            </div>
+          )}
+        </div>
+      </div>
+    </section>
+  );
+}
+</file>
+
+<file path="src/components/Navbar.tsx">
+import { useState, useEffect } from 'react';
+import { Menu, X } from 'lucide-react';
+
+interface NavbarProps {
+  onOpenAccess: () => void;
+}
+
+const NAV_LINKS = [
+  { label: 'Overview', href: '#overview' },
+  { label: 'Capabilities', href: '#capabilities' },
+  { label: 'DPDP Coverage', href: '#dpdp-coverage' },
+  { label: 'FAQ', href: '#faq' },
+];
+
+export function Navbar({ onOpenAccess }: NavbarProps) {
+  const [mobileOpen, setMobileOpen] = useState(false);
+
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setMobileOpen(false);
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, []);
+
+  return (
+    <header className="sticky top-0 z-40 h-16 border-b border-black/[0.08] bg-[#F5F5F7]/85 backdrop-blur-md">
+      <div className="mx-auto flex h-full max-w-[1160px] items-center justify-between px-6 sm:px-8">
+        {/* Brand */}
+        <a
+          href="#top"
+          className="flex items-center gap-2.5 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2F6F65]"
+        >
+          <img
+            src="/brand/app-icon.svg"
+            alt="DPDP Vault"
+            className="h-8 w-8 rounded-lg shadow-sm"
+          />
+          <span className="flex items-baseline gap-1.5">
+            <span className="text-[15px] font-semibold tracking-[-0.015em] text-[#1D1D1F]">
+              DPDP Vault
+            </span>
+            <span className="hidden text-[12px] font-normal text-[#6E6E73] sm:inline">
+              by VIGAM Labs
+            </span>
+          </span>
+        </a>
+
+        {/* Desktop Nav */}
+        <nav aria-label="Primary" className="hidden items-center gap-7 md:flex">
+          {NAV_LINKS.map((link) => (
+            <a
+              key={link.href}
+              href={link.href}
+              className="text-[13.5px] font-medium text-[#52555A] transition-colors duration-200 hover:text-[#1D1D1F]"
+            >
+              {link.label}
+            </a>
+          ))}
+        </nav>
+
+        {/* Right Controls */}
+        <div className="flex items-center gap-3">
+          <button
+            type="button"
+            onClick={onOpenAccess}
+            className="hidden rounded-full bg-[#2F6F65] px-4 py-1.5 text-[13.5px] font-medium text-white transition-colors duration-200 hover:bg-[#255A52] sm:inline-flex"
+          >
+            Book Walkthrough
+          </button>
+
+          <button
+            type="button"
+            onClick={() => setMobileOpen((prev) => !prev)}
+            aria-expanded={mobileOpen}
+            aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
+            className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-black/[0.08] bg-white text-[#1D1D1F] md:hidden"
+          >
+            {mobileOpen ? <X className="h-4 w-4" strokeWidth={1.75} /> : <Menu className="h-4 w-4" strokeWidth={1.75} />}
+          </button>
+        </div>
+      </div>
+
+      {/* Mobile Drawer */}
+      {mobileOpen && (
+        <div className="border-b border-black/[0.08] bg-[#F5F5F7]/95 px-6 py-4 backdrop-blur-md md:hidden">
+          <nav aria-label="Mobile" className="flex flex-col gap-3">
+            {NAV_LINKS.map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                onClick={() => setMobileOpen(false)}
+                className="rounded-lg px-2 py-1.5 text-[15px] font-medium text-[#1D1D1F] hover:bg-black/[0.04]"
+              >
+                {link.label}
+              </a>
+            ))}
+            <div className="mt-2 border-t border-black/[0.06] pt-3">
+              <button
+                type="button"
+                onClick={() => {
+                  setMobileOpen(false);
+                  onOpenAccess();
+                }}
+                className="w-full rounded-full bg-[#2F6F65] px-4 py-2 text-[13.5px] font-medium text-white"
+              >
+                Book Walkthrough
+              </button>
+            </div>
+          </nav>
+        </div>
+      )}
+    </header>
+  );
+}
+</file>
+
+<file path="src/components/SpecTable.tsx">
+import { DPDP_SPEC_ROWS } from '../data/content';
+import { useReveal } from '../hooks/useReveal';
+
+export function SpecTable() {
+  const { ref, isVisible } = useReveal();
+
+  return (
+    <section id="dpdp-coverage" className="border-t border-black/[0.08] bg-white py-20 lg:py-28">
+      <div
+        ref={ref}
+        className={`reveal-section mx-auto max-w-[1160px] px-6 sm:px-8 ${
+          isVisible ? 'is-visible' : ''
+        }`}
+      >
+        <div className="max-w-[740px]">
+          <p className="font-mono text-[11.5px] font-semibold uppercase tracking-[0.06em] text-[#2F6F65]">
+            Statutory Coverage
+          </p>
+          <h2 className="mt-3 text-[clamp(1.875rem,3.2vw,2.75rem)] font-semibold leading-[1.12] tracking-[-0.025em] text-[#1D1D1F]">
+            DPDP Act 2023 & Rules 2025 specifications.
+          </h2>
+          <p className="mt-3.5 max-w-[60ch] text-[16px] leading-[1.55] text-[#52555A]">
+            Every statutory mandate mapped directly to deterministic, local deliverables inside DPDP Vault.
+          </p>
+        </div>
+
+        <div className="mt-10 overflow-x-auto rounded-2xl border border-black/[0.08]">
+          <table className="w-full min-w-[720px] border-collapse text-left">
+            <thead>
+              <tr className="border-b border-black/[0.08] bg-[#F8F9FA] text-[11.5px] font-semibold uppercase tracking-[0.06em] text-[#6E6E73]">
+                <th className="w-[26%] px-5 py-3.5">Statutory Mandate</th>
+                <th className="w-[24%] px-5 py-3.5">DPDP Reference & Exposure</th>
+                <th className="w-[50%] px-5 py-3.5">What DPDP Vault Delivers Locally</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-black/[0.06] text-[14.5px]">
+              {DPDP_SPEC_ROWS.map((row) => {
+                const badgeStyle =
+                  row.exposureTone === 'critical'
+                    ? 'bg-[#FDECEC] text-[#D93025]'
+                    : row.exposureTone === 'warning'
+                    ? 'bg-[#FEF5E6] text-[#C97A00]'
+                    : 'bg-[#ECEEEF] text-[#52555A]';
+
+                return (
+                  <tr key={row.mandate} className="align-top">
+                    <td className="px-5 py-4 font-semibold text-[#1D1D1F]">{row.mandate}</td>
+                    <td className="px-5 py-4">
+                      <span className="block font-mono text-[12.5px] font-medium text-[#1D1D1F]">
+                        {row.reference}
+                      </span>
+                      <span
+                        className={`mt-1.5 inline-block rounded-full px-2.5 py-0.5 font-mono text-[11px] font-medium tabular-nums ${badgeStyle}`}
+                      >
+                        {row.exposure}
+                      </span>
+                    </td>
+                    <td className="px-5 py-4 leading-[1.6] text-[#52555A]">{row.deliverable}</td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  );
+}
+</file>
+
+<file path="src/data/content.ts">
+export type ShowcaseTabId = 'overview' | 'files' | 'requests' | 'governance' | 'audit';
+
+export interface ShowcaseTab {
+  id: ShowcaseTabId;
+  label: string;
+  screenshotPath: string;
+  videoPath: string;
+  caption: string;
+  windowTitle: string;
+  sidebarActive: string;
+  expectedDimensions: string;
+}
+
+export const SHOWCASE_TABS: ShowcaseTab[] = [
+  {
+    id: 'overview',
+    label: 'Overview',
+    screenshotPath: '/screenshots/overview.png',
+    videoPath: '/demos/overview.mp4',
+    caption: 'Readiness score, priority queue, and statutory penalty exposure across five DPDP controls.',
+    windowTitle: 'DPDP Vault — Overview',
+    sidebarActive: 'Overview',
+    expectedDimensions: '1440×900 @2x',
+  },
+  {
+    id: 'files',
+    label: 'Files',
+    screenshotPath: '/screenshots/files.png',
+    videoPath: '/demos/files.mp4',
+    caption: 'Deep inspection across 12+ file formats including scanned image-only KYC PDFs via offline OCR.',
+    windowTitle: 'DPDP Vault — Discovery & Files',
+    sidebarActive: 'Files',
+    expectedDimensions: '1440×900 @2x',
+  },
+  {
+    id: 'requests',
+    label: 'Requests',
+    screenshotPath: '/screenshots/requests.png',
+    videoPath: '/demos/requests.mp4',
+    caption: '90-day DSAR SLA queue, Section 11 access packages, and 72-hour DPBI breach kit.',
+    windowTitle: 'DPDP Vault — Rights & Breach Requests',
+    sidebarActive: 'Requests',
+    expectedDimensions: '1440×900 @2x',
+  },
+  {
+    id: 'governance',
+    label: 'Governance',
+    screenshotPath: '/screenshots/governance.png',
+    videoPath: '/demos/governance.mp4',
+    caption: 'Auto-discovered RoPA data map, Retention Radar, and 8-language privacy notices.',
+    windowTitle: 'DPDP Vault — Governance & Notices',
+    sidebarActive: 'Governance',
+    expectedDimensions: '1440×900 @2x',
+  },
+  {
+    id: 'audit',
+    label: 'Audit & Backups',
+    screenshotPath: '/screenshots/audit.png',
+    videoPath: '/demos/audit.mp4',
+    caption: 'SHA-256 hash-chained Rule 6 logs, Ed25519 certificates, and AES-256 encrypted backup shredding.',
+    windowTitle: 'DPDP Vault — Audit & Vault Backups',
+    sidebarActive: 'Audit & Backups',
+    expectedDimensions: '1440×900 @2x',
+  },
+];
+
+export interface ProofSpec {
+  title: string;
+  description: string;
+  meta: string;
+}
+
+export const ARCHITECTURAL_PROOFS: ProofSpec[] = [
+  {
+    title: '100% On-Device',
+    description: 'Runs locally on FastAPI + SQLite. No cloud sync, no external fonts, zero telemetry.',
+    meta: 'localhost · SQLite WAL',
+  },
+  {
+    title: '18+ Indian Detectors',
+    description: 'Verhoeff Aadhaar, PAN inside GSTIN, Luhn cards, 45+ NPCI UPI handles, ABHA & Section 9 minor DOBs.',
+    meta: 'Zero-false-positive math',
+  },
+  {
+    title: 'Offline RapidOCR',
+    description: 'Reads image-only scanned KYC PDFs and photos locally and burns pixel-level redactions.',
+    meta: 'ONNX Runtime · Air-gapped',
+  },
+  {
+    title: 'Ed25519 + SHA-256',
+    description: 'Hash-chained Rule 6 audit logs, AES-256 encrypted vault backups, and signed certificates.',
+    meta: 'Tamper-evident proof',
+  },
+];
+
+export interface EditorialChapter {
+  id: string;
+  eyebrow: string;
+  heading: string;
+  paragraphs: string[];
+  screenshotPath: string;
+  screenshotAlt: string;
+  demoTabId: ShowcaseTabId;
+  reversed?: boolean;
+  detailKind: 'formats' | 'timeline' | 'hashchain';
+  formats?: string[];
+  timelineSteps?: { step: string; detail: string }[];
+  hashReadout?: string;
+}
+
+export const EDITORIAL_CHAPTERS: EditorialChapter[] = [
+  {
+    id: 'discovery',
+    eyebrow: '01 · DISCOVERY',
+    heading: "Find what's hiding across folders, scans, and forgotten backups.",
+    paragraphs: [
+      'Indian SMB data rarely lives in one neat database. It sits across Shopify CSV exports, Tally and HR Excel masters, scanned KYC photocopies, clinic lab PDFs, and four-year-old JSON archives.',
+      'DPDP Vault inspects folders locally using mathematical checksums (Verhoeff, Luhn, GSTIN-embedded PAN) and offline RapidOCR—surfacing hidden metadata layers and flagging Section 9 minor (<18) records automatically without false-positive noise.',
+    ],
+    screenshotPath: '/screenshots/files.png',
+    screenshotAlt: 'DPDP Vault Files view showing local folder discovery and offline OCR inspection',
+    demoTabId: 'files',
+    detailKind: 'formats',
+    formats: ['PDF', 'XLSX', 'CSV', 'DOCX', 'EML', 'JSON', 'XML', 'PNG / JPG'],
+  },
+  {
+    id: 'dsar-breach',
+    eyebrow: '02 · DSAR & BREACH RESPONSE',
+    heading: 'Meet 90-day DSAR and 72-hour DPBI timelines without panic.',
+    paragraphs: [
+      'Log Data Principal tickets with automatic 90-day SLA tracking, export Section 11 Access Summaries without leaking third-party rows, and execute coordinate-scoped Section 12 erasure that leaves unrelated employees sharing the same IFSC untouched.',
+      'When an incident occurs, launch the 72-hour DPBI Breach Kit with automated blast-radius counts and pre-structured Rule 7 notification packets.',
+    ],
+    screenshotPath: '/screenshots/requests.png',
+    screenshotAlt: 'DPDP Vault Requests view showing 90-day DSAR SLA queue and 72-hour DPBI breach kit',
+    demoTabId: 'requests',
+    reversed: true,
+    detailKind: 'timeline',
+    timelineSteps: [
+      { step: 'Sec 11 Access', detail: 'Filtered Principal summary' },
+      { step: 'Sec 12 Coordinate Erasure', detail: 'Row & cell-scoped diff' },
+      { step: 'Rule 7 72-Hr DPBI Packet', detail: 'Blast-radius & notice kit' },
+    ],
+  },
+  {
+    id: 'governance-audit',
+    eyebrow: '03 · GOVERNANCE & AUDIT',
+    heading: 'Stay audit-ready with verifiable local proof.',
+    paragraphs: [
+      'Maintain an auto-discovered Record of Processing Activities (RoPA) alongside a Retention Radar that triggers Rule 8 48-hour pre-erasure notices before stale exports cross statutory thresholds.',
+      'Every remediation creates a Fernet AES-256 encrypted rollback snapshot—restorable in one click or permanently cryptographically shredded for Section 12(3) final destruction—recorded inside a tamper-evident Rule 6 log.',
+    ],
+    screenshotPath: '/screenshots/audit.png',
+    screenshotAlt: 'DPDP Vault Audit & Backups view showing SHA-256 hash chain and Ed25519 certificates',
+    demoTabId: 'audit',
+    detailKind: 'hashchain',
+    hashReadout: 'SHA-256 chain intact · Rule 6 1-year log · Ed25519 signed',
+  },
+];
+
+export type RemediationStrategy = 'original' | 'redact' | 'mask' | 'tokenize';
+
+export interface StrategyMeta {
+  id: RemediationStrategy;
+  label: string;
+  description: string;
+}
+
+export const REMEDIATION_STRATEGIES: StrategyMeta[] = [
+  {
+    id: 'original',
+    label: 'Original',
+    description: 'Unmodified source values discovered inside hr_kyc_master.xlsx (Row 14).',
+  },
+  {
+    id: 'redact',
+    label: 'Full Redact',
+    description: 'Irreversible DPDP placeholder replacement; original bytes overwritten after AES-256 backup.',
+  },
+  {
+    id: 'mask',
+    label: 'Format-Preserving Mask',
+    description: 'Preserves trailing check digits and domain structure for downstream reconciliation.',
+  },
+  {
+    id: 'tokenize',
+    label: 'Deterministic Token',
+    description: 'HMAC-derived local vault tokens preserve referential joins across spreadsheets.',
+  },
+];
+
+export interface RemediationField {
+  key: 'name' | 'pan' | 'mobile' | 'email' | 'upi' | 'ifsc';
+  label: string;
+  detector: string;
+  sharedIfsc?: boolean;
+  values: Record<RemediationStrategy, string>;
+}
+
+export const PRIMARY_RECORD_FIELDS: RemediationField[] = [
+  {
+    key: 'name',
+    label: 'Full Name',
+    detector: 'Principal Entity',
+    values: {
+      original: 'Rohan Deshmukh',
+      redact: '[REDACTED-DPDP]',
+      mask: 'R**** D*******',
+      tokenize: '[TOK-NAME-4A19C0]',
+    },
+  },
+  {
+    key: 'pan',
+    label: 'PAN',
+    detector: 'IN_PAN · Regex + Entity',
+    values: {
+      original: 'ABCPD4821K',
+      redact: '[REDACTED-DPDP]',
+      mask: 'XXXXXX821K',
+      tokenize: '[TOK-PAN-8F2A19]',
+    },
+  },
+  {
+    key: 'mobile',
+    label: 'Mobile',
+    detector: 'IN_MOBILE · E.164',
+    values: {
+      original: '+91 9765432109',
+      redact: '[REDACTED-DPDP]',
+      mask: '+91-XXXXXX2109',
+      tokenize: '[TOK-MOBI-3C91E4]',
+    },
+  },
+  {
+    key: 'email',
+    label: 'Email',
+    detector: 'EMAIL_ADDRESS',
+    values: {
+      original: 'rohan.deshmukh@yahoo.in',
+      redact: '[REDACTED-DPDP]',
+      mask: 'r***@yahoo.in',
+      tokenize: '[TOK-EMAI-7D04B2]',
+    },
+  },
+  {
+    key: 'upi',
+    label: 'UPI ID',
+    detector: 'IN_UPI · 45+ NPCI',
+    values: {
+      original: 'rohan.d@okaxis',
+      redact: '[REDACTED-DPDP]',
+      mask: 'ro***@okaxis',
+      tokenize: '[TOK-UPI-91A6F0]',
+    },
+  },
+  {
+    key: 'ifsc',
+    label: 'Bank IFSC',
+    detector: 'IN_IFSC · Coordinate-Scoped',
+    sharedIfsc: true,
+    values: {
+      original: 'HDFC0001234',
+      redact: '[REDACTED-DPDP]',
+      mask: 'HDFC0XXXX34',
+      tokenize: '[TOK-IFSC-5E2B88]',
+    },
+  },
+];
+
+export const NEIGHBOR_RECORD_FIELDS: RemediationField[] = [
+  {
+    key: 'name',
+    label: 'Full Name',
+    detector: 'Row 15 · Unrelated Principal',
+    values: {
+      original: 'Riya Kulkarni',
+      redact: 'Riya Kulkarni',
+      mask: 'Riya Kulkarni',
+      tokenize: 'Riya Kulkarni',
+    },
+  },
+  {
+    key: 'pan',
+    label: 'PAN',
+    detector: 'Row 15 · Untouched',
+    values: {
+      original: 'EFGHK9104M',
+      redact: 'EFGHK9104M',
+      mask: 'EFGHK9104M',
+      tokenize: 'EFGHK9104M',
+    },
+  },
+  {
+    key: 'ifsc',
+    label: 'Bank IFSC',
+    detector: 'Shared IFSC · Preserved',
+    sharedIfsc: true,
+    values: {
+      original: 'HDFC0001234',
+      redact: 'HDFC0001234',
+      mask: 'HDFC0001234',
+      tokenize: 'HDFC0001234',
+    },
+  },
+];
+
+export type NoticeLangCode = 'en' | 'hi' | 'ta' | 'mr' | 'kn' | 'bn' | 'te' | 'gu';
+
+export interface NoticeTranslation {
+  code: NoticeLangCode;
+  nativeLabel: string;
+  englishName: string;
+  heading: string;
+  badge: string;
+  intro: string;
+  categoriesHeading: string;
+  categories: string[];
+  rightsHeading: string;
+  rightsSummary: string;
+  dpoLabel: string;
+}
+
+export const NOTICE_TRANSLATIONS: NoticeTranslation[] = [
+  {
+    code: 'en',
+    nativeLabel: 'English',
+    englishName: 'English',
+    heading: 'Privacy & Consent Notice (Section 5 & Rule 3)',
+    badge: 'DPDP Act 2023 · English',
+    intro:
+      'We process only the personal data strictly necessary for payroll, statutory tax filings, and KYC verification. No data is sold or transferred to third-party ad networks.',
+    categoriesHeading: 'Itemised Data Categories',
+    categories: ['Identity & Tax (PAN)', 'Contact (Mobile, Email)', 'Bank & UPI Settlement'],
+    rightsHeading: 'Your Data Principal Rights',
+    rightsSummary:
+      'You may request an access summary (Sec 11), correction or erasure (Sec 12), or withdraw consent at any time via our local DPO desk within a 90-day SLA.',
+    dpoLabel: 'Data Protection Officer: Aarti Kulkarni · dpo@acme-smb.in',
+  },
+  {
+    code: 'hi',
+    nativeLabel: 'हिन्दी',
+    englishName: 'Hindi',
+    heading: 'गोपनीयता एवं सहमति सूचना (धारा 5 और नियम 3)',
+    badge: 'DPDP Act 2023 · हिन्दी',
+    intro:
+      'हम केवल वेतन भुगतान, वैधानिक कर फाइलिंग और KYC सत्यापन के लिए आवश्यक व्यक्तिगत डेटा को ही संसाधित करते हैं। आपका डेटा किसी तृतीय-पक्ष नेटवर्क को नहीं बेचा जाता।',
+    categoriesHeading: 'डेटा की श्रेणियाँ',
+    categories: ['पहचान और कर (PAN)', 'संपर्क (मोबाइल, ईमेल)', 'बैंक और UPI विवरण'],
+    rightsHeading: 'डेटा प्रिंसिपल के अधिकार',
+    rightsSummary:
+      'आप धारा 11 के तहत डेटा सारांश, धारा 12 के तहत सुधार या विलोपन का अनुरोध कर सकते हैं और 90 दिनों की समय-सीमा में सहमति वापस ले सकते हैं।',
+    dpoLabel: 'डेटा संरक्षण अधिकारी: आरती कुलकर्णी · dpo@acme-smb.in',
+  },
+  {
+    code: 'ta',
+    nativeLabel: 'தமிழ்',
+    englishName: 'Tamil',
+    heading: 'தனியுரிமை மற்றும் ஒப்புதல் அறிவிப்பு (பிரிவு 5 & விதி 3)',
+    badge: 'DPDP Act 2023 · தமிழ்',
+    intro:
+      'சம்பளப் பட்டியல், வரி தாக்கல் மற்றும் KYC சரிபார்ப்புக்குத் தேவையான தனிப்பட்ட தரவை மட்டுமே நாங்கள் செயலாக்குகிறோம். மூன்றாம் தரப்பினருக்கு தரவு விற்கப்படாது.',
+    categoriesHeading: 'தனிப்பட்ட தரவு வகைகள்',
+    categories: ['அடையாளம் & வரி (PAN)', 'தொடர்பு (மொபைல், மின்னஞ்சல்)', 'வங்கி & UPI விவரம்'],
+    rightsHeading: 'உங்கள் தரவு உரிமைகள்',
+    rightsSummary:
+      'பிரிவு 11-இன் கீழ் தரவு சுருக்கம், பிரிவு 12-இன் கீழ் திருத்தம் அல்லது நீக்கம் மற்றும் ஒப்புதலைத் திரும்பப் பெறுதல் ஆகியவற்றை 90 நாட்கள் SLA-க்குள் கோரலாம்.',
+    dpoLabel: 'தரவு பாதுகாப்பு அதிகாரி: ஆர்த்தி குல்கர்னி · dpo@acme-smb.in',
+  },
+  {
+    code: 'mr',
+    nativeLabel: 'मराठी',
+    englishName: 'Marathi',
+    heading: 'गोपनीयता व संमती सूचना (कलम 5 व नियम 3)',
+    badge: 'DPDP Act 2023 · मराठी',
+    intro:
+      'आम्ही केवळ वेतन, वैधानिक कर विवरणपत्रे आणि KYC पडताळणीसाठी आवश्यक असलेला वैयक्तिक डेटा प्रक्रिया करतो. कोणताही डेटा तृतीय-पक्ष नेटवर्कला विकला जात नाही.',
+    categoriesHeading: 'तपशीलवार डेटा श्रेणी',
+    categories: ['ओळख व कर (PAN)', 'संपर्क (मोबाईल, ईमेल)', 'बँक व UPI तपशील'],
+    rightsHeading: 'तुमचे डेटा प्रिन्सिपल अधिकार',
+    rightsSummary:
+      'तुम्ही कलम 11 अंतर्गत माहिती सारांश, कलम 12 अंतर्गत दुरुस्ती किंवा डेटा हटवण्याची विनंती 90 दिवसांच्या SLA मध्ये करू शकता.',
+    dpoLabel: 'डेटा संरक्षण अधिकारी: आरती कुलकर्णी · dpo@acme-smb.in',
+  },
+  {
+    code: 'kn',
+    nativeLabel: 'ಕನ್ನಡ',
+    englishName: 'Kannada',
+    heading: 'ಗೌಪ್ಯತೆ ಮತ್ತು ಸಮ್ಮತಿ ಸೂಚನೆ (ವಿಭಾಗ 5 ಮತ್ತು ನಿಯಮ 3)',
+    badge: 'DPDP Act 2023 · ಕನ್ನಡ',
+    intro:
+      'ವೇತನ ಪಾವತಿ, ತೆರಿಗೆ ಸಲ್ಲಿಕೆ ಮತ್ತು KYC ಪರಿಶೀಲನೆಗೆ ಅಗತ್ಯವಿರುವ ವೈಯಕ್ತಿಕ ಡೇಟಾವನ್ನು ಮಾತ್ರ ನಾವು ಸಂಸ್ಕರಿಸುತ್ತೇವೆ. ಯಾವುದೇ ಡೇಟಾವನ್ನು ಮೂರನೇ ವ್ಯಕ್ತಿಗಳಿಗೆ ಮಾರಾಟ ಮಾಡುವುದಿಲ್ಲ.',
+    categoriesHeading: 'ವಿವರವಾದ ಡೇಟಾ ವರ್ಗಗಳು',
+    categories: ['ಗುರುತು ಮತ್ತು ತೆರಿಗೆ (PAN)', 'ಸಂಪರ್ಕ (ಮೊಬೈಲ್, ಇಮೇಲ್)', 'ಬ್ಯಾಂಕ್ ಮತ್ತು UPI ವಿವರ'],
+    rightsHeading: 'ನಿಮ್ಮ ಡೇಟಾ ಹಕ್ಕುಗಳು',
+    rightsSummary:
+      'ವಿಭಾಗ 11ರ ಅಡಿಯಲ್ಲಿ ಪ್ರವೇಶ ಸಾರಾಂಶ, ವಿಭಾಗ 12ರ ಅಡಿಯಲ್ಲಿ ತಿದ್ದುಪಡಿ ಅಥವಾ ಅಳಿಸುವಿಕೆಯನ್ನು 90 ದಿನಗಳ SLA ಒಳಗೆ ಕೋರಬಹುದು.',
+    dpoLabel: 'ಡೇಟಾ ಸಂರಕ್ಷಣಾ ಅಧಿಕಾರಿ: ಆರತಿ ಕುಲಕರ್ಣಿ · dpo@acme-smb.in',
+  },
+  {
+    code: 'bn',
+    nativeLabel: 'বাংলা',
+    englishName: 'Bengali',
+    heading: 'গোপনীয়তা ও সম্মতি বিজ্ঞপ্তি (ধারা 5 ও বিধি 3)',
+    badge: 'DPDP Act 2023 · বাংলা',
+    intro:
+      'আমরা শুধুমাত্র বেতন প্রক্রিয়াকরণ, কর দাখিল এবং KYC যাচাইকরণের জন্য প্রয়োজনীয় ব্যক্তিগত তথ্য ব্যবহার করি। কোনো তথ্য তৃতীয় পক্ষের কাছে বিক্রি করা হয় না।',
+    categoriesHeading: 'তথ্যের বিভাগসমূহ',
+    categories: ['পরিচয় ও কর (PAN)', 'যোগাযোগ (মোবাইল, ইমেল)', 'ব্যাংক ও UPI তথ্য'],
+    rightsHeading: 'আপনার ডেটা প্রিন্সিপাল অধিকার',
+    rightsSummary:
+      'ধারা 11 অনুযায়ী তথ্যের সারসংক্ষেপ, ধারা 12 অনুযায়ী সংশোধন বা মুছে ফেলার অনুরোধ এবং সম্মতি প্রত্যাহার 90 দিনের SLA-র মধ্যে করতে পারবেন।',
+    dpoLabel: 'ডেটা সুরক্ষা কর্মকর্তা: আরতি কুলকার্নি · dpo@acme-smb.in',
+  },
+  {
+    code: 'te',
+    nativeLabel: 'తెలుగు',
+    englishName: 'Telugu',
+    heading: 'గోప్యత మరియు సమ్మతి నోటీసు (సెక్షన్ 5 & రూల్ 3)',
+    badge: 'DPDP Act 2023 · తెలుగు',
+    intro:
+      'జీతాల చెల్లింపు, పన్ను దాఖలు మరియు KYC ధృవీకరణకు అవసరమైన వ్యక్తిగత డేటాను మాత్రమే మేము ప్రాసెస్ చేస్తాము. మూడవ పక్షాలకు డేటా విక్రయించబడదు.',
+    categoriesHeading: 'డేటా వర్గాలు',
+    categories: ['గుర్తింపు & పన్ను (PAN)', 'సంప్రదింపు (మొబైల్, ఇమెయిల్)', 'బ్యాంక్ & UPI వివరాలు'],
+    rightsHeading: 'మీ డేటా ప్రిన్సిపల్ హక్కులు',
+    rightsSummary:
+      'సెక్షన్ 11 కింద యాక్సెస్ సారాంశం, సెక్షన్ 12 కింద సవరణ లేదా తొలగింపు అభ్యర్థనను 90 రోజుల SLA లోపు సమర్పించవచ్చు.',
+    dpoLabel: 'డేటా రక్షణ అధికారి: ఆర్తి కులకర్ణి · dpo@acme-smb.in',
+  },
+  {
+    code: 'gu',
+    nativeLabel: 'ગુજરાતી',
+    englishName: 'Gujarati',
+    heading: 'ગોપનીયતા અને સંમતિ સૂચના (કલમ 5 અને નિયમ 3)',
+    badge: 'DPDP Act 2023 · ગુજરાતી',
+    intro:
+      'અમે ફક્ત પગાર, વૈધાનિક કર ફાઇલિંગ અને KYC ચકાસણી માટે જરૂરી વ્યક્તિગત ડેટા પર પ્રક્રિયા કરીએ છીએ. કોઈપણ ડેટા તૃતીય-પક્ષને વેચવામાં આવતો નથી.',
+    categoriesHeading: 'ડેટાની શ્રેણીઓ',
+    categories: ['ઓળખ અને કર (PAN)', 'સંપર્ક (મોબાઇલ, ઇમેઇલ)', 'બેંક અને UPI વિગત'],
+    rightsHeading: 'તમારા ડેટા પ્રિન્સિપાલ અધિકારો',
+    rightsSummary:
+      'તમે કલમ 11 હેઠળ ડેટા સારાંશ, કલમ 12 હેઠળ સુધારો અથવા ભૂંસી નાખવાની વિનંતી 90 દિવસની SLA માં કરી શકો છો.',
+    dpoLabel: 'ડેટા સંરક્ષણ અધિકારી: આરતી કુલકર્ણી · dpo@acme-smb.in',
+  },
+];
+
+export interface SpecRow {
+  mandate: string;
+  reference: string;
+  exposure: string;
+  exposureTone: 'neutral' | 'warning' | 'critical';
+  deliverable: string;
+}
+
+export const DPDP_SPEC_ROWS: SpecRow[] = [
+  {
+    mandate: 'Privacy & Consent Notices',
+    reference: 'Sec 5 · Rule 3',
+    exposure: 'Statutory prerequisite',
+    exposureTone: 'neutral',
+    deliverable:
+      'Offline generator producing itemised HTML/JSON notices in English + 7 Indian languages with DPO contact & withdrawal links.',
+  },
+  {
+    mandate: 'Security Safeguards & Access Logs',
+    reference: 'Sec 8(5) · Rule 6',
+    exposure: 'Up to ₹250 Cr',
+    exposureTone: 'critical',
+    deliverable:
+      'SHA-256 hash-chained 1-year local audit log, Ed25519 signed compliance certificates, and Fernet AES-256 encrypted vault backups.',
+  },
+  {
+    mandate: '72-Hour Data Breach Reporting',
+    reference: 'Sec 8(6) · Rule 7',
+    exposure: 'Up to ₹200 Cr',
+    exposureTone: 'critical',
+    deliverable:
+      'Instant 72-hour DPBI Breach Kit with automated folder blast-radius counts, affected Data Principal tallies, and Rule 7 notice drafts.',
+  },
+  {
+    mandate: 'Retention Limits & 48-Hr Notice',
+    reference: 'Sec 8(7) · Rule 8 · Schedule III',
+    exposure: 'Up to ₹50 Cr',
+    exposureTone: 'warning',
+    deliverable:
+      'Retention Radar tracking stale exports by file age, paired with Rule 8 48-hour pre-erasure notice templates and dry-run previews.',
+  },
+  {
+    mandate: "Children's Data Safeguards",
+    reference: 'Sec 9 · Rule 10',
+    exposure: 'Up to ₹200 Cr',
+    exposureTone: 'critical',
+    deliverable:
+      'Automatic <18 minor DOB detection across HR/patient spreadsheets and flagged verifiable parental consent review queues.',
+  },
+  {
+    mandate: 'Data Principal Rights & 90-Day SLA',
+    reference: 'Sec 11–14 · Rule 14',
+    exposure: 'Up to ₹50 Cr',
+    exposureTone: 'warning',
+    deliverable:
+      'DSAR ticket queue with 90-day SLA countdowns, filtered Section 11 access packages, and coordinate-scoped Section 12 erasure.',
+  },
+  {
+    mandate: 'Record of Processing Activities',
+    reference: 'Sec 10 · Rule 13',
+    exposure: 'Significant Fiduciary / Audit',
+    exposureTone: 'neutral',
+    deliverable:
+      'Auto-discovered RoPA data map linking local directories, detected Indian PII categories, purpose tags, and retention owners.',
+  },
+];
+
+export const SANDBOX_FILES = [
+  { name: 'shopify_orders_export.csv', tag: 'D2C Orders' },
+  { name: 'hr_kyc_master.xlsx', tag: 'Minor DOB (<18)' },
+  { name: 'clinic_diagnostics_report.pdf', tag: 'ABHA & Patient' },
+  { name: 'vendor_onboarding_2024.docx', tag: 'PAN & IFSC' },
+  { name: 'scanned_kyc_photocopy.pdf', tag: 'Image-only OCR' },
+  { name: 'legacy_crm_dump_2022.json', tag: 'Stale Retention' },
+  { name: 'support_escalation_thread.eml', tag: 'Email & UPI' },
+  { name: 'clean_inventory_control.csv', tag: 'Zero-PII Control' },
+];
+
+export interface FaqItem {
+  question: string;
+  answer: string;
+}
+
+export const FAQ_ITEMS: FaqItem[] = [
+  {
+    question: 'Does any file or metadata ever leave our machine?',
+    answer:
+      'No. DPDP Vault runs 100% locally on FastAPI + SQLite on your workstation or internal server. Discovery, RapidOCR, redaction, and Ed25519 certificate signing all execute on-device with zero outbound telemetry.',
+  },
+  {
+    question: 'Why not use a cloud DPDP SaaS?',
+    answer:
+      'Uploading raw HR sheets, patient lab PDFs, and scanned KYC copies to a third-party SaaS expands your breach blast radius and forces cross-system DPAs before you even know what is in your folders. Keeping discovery and redaction local eliminates that exposure.',
+  },
+  {
+    question: 'What if someone accidentally redacts the wrong record?',
+    answer:
+      'Before modifying any file, DPDP Vault shows a dry-run diff preview and writes a Fernet AES-256 encrypted rollback snapshot inside your local vault. You can restore the exact original file in one click—or permanently cryptographically shred the backup when fulfilling Section 12(3) final erasure.',
+  },
+  {
+    question: 'Does it handle scanned Aadhaar/PAN PDFs and regional Indian languages?',
+    answer:
+      'Yes. Offline RapidOCR (ONNX Runtime) reads image-only scanned PDFs, PNGs, and JPEGs and burns pixel-level redaction boxes directly onto the rendered pages. Privacy notices under Section 5 & Rule 3 are generated offline in English plus 7 Indian languages.',
+  },
+  {
+    question: 'Who is DPDP Vault built for?',
+    answer:
+      'Indian SMBs and mid-market teams handling sensitive customer or employee files on desktops and shared drives: clinics and diagnostics centres, D2C e-commerce brands, CA and advisory firms, HR/payroll agencies, and lean SaaS teams.',
+  },
+  {
+    question: 'How is it deployed and licensed?',
+    answer:
+      'DPDP Vault ships as a standalone local desktop application for Windows and macOS with a single annual workstation or team licence—no per-GB cloud ingestion fees or mandatory cloud connectors.',
+  },
+];
+</file>
+
+<file path="src/hooks/useReveal.ts">
+import { useEffect, useRef, useState } from 'react';
+
+export function useReveal<T extends HTMLElement = HTMLDivElement>() {
+  const ref = useRef<T | null>(null);
+  const [isVisible, setIsVisible] = useState(false);
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+
+    if (typeof IntersectionObserver === 'undefined') {
+      setIsVisible(true);
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            setIsVisible(true);
+            observer.disconnect();
+            break;
+          }
+        }
+      },
+      { threshold: 0.08, rootMargin: '0px 0px -24px 0px' }
+    );
+
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
+
+  return { ref, isVisible };
+}
+</file>
+
+<file path="src/App.tsx">
+import { useState } from 'react';
+import { Navbar } from './components/Navbar';
+import { HeroShowcase } from './components/HeroShowcase';
+import { ArchitecturalProof } from './components/ArchitecturalProof';
+import { EditorialChapters } from './components/EditorialChapters';
+import { InteractiveWorkbench } from './components/InteractiveWorkbench';
+import { SpecTable } from './components/SpecTable';
+import { FaqAndCta } from './components/FaqAndCta';
+import { AccessModal } from './components/AccessModal';
+
+export default function App() {
+  const [accessOpen, setAccessOpen] = useState(false);
+
+  return (
+    <div id="top" className="min-h-screen bg-[#F5F5F7] text-[#1D1D1F]">
+      <Navbar onOpenAccess={() => setAccessOpen(true)} />
+
+      <main>
+        <HeroShowcase onOpenAccess={() => setAccessOpen(true)} />
+        <ArchitecturalProof />
+        <EditorialChapters />
+        <InteractiveWorkbench />
+        <SpecTable />
+        <FaqAndCta onOpenAccess={() => setAccessOpen(true)} />
+      </main>
+
+      <AccessModal isOpen={accessOpen} onClose={() => setAccessOpen(false)} />
+    </div>
+  );
+}
+</file>
+
+<file path="src/index.css">
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/inter/700.css';
+@import '@fontsource/jetbrains-mono/400.css';
+@import '@fontsource/jetbrains-mono/500.css';
+@import '@fontsource/jetbrains-mono/600.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-canvas: #F5F5F7;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #ECEEEF;
+  --bg-sidebar-tint: #F8F9FA;
+  --border-hairline: rgba(0, 0, 0, 0.08);
+  --border-subtle: rgba(0, 0, 0, 0.05);
+
+  --ink-primary: #1D1D1F;
+  --ink-secondary: #52555A;
+  --ink-tertiary: #6E6E73;
+
+  --brand-primary: #2F6F65;
+  --brand-hover: #255A52;
+  --brand-tint: #E6F0EE;
+  --brand-border: #C5DDD9;
+
+  --status-critical: #D93025;
+  --status-critical-soft: #FDECEC;
+  --status-warning: #C97A00;
+  --status-warning-soft: #FEF5E6;
+  --status-verified: #1F8B4C;
+  --status-verified-soft: #E9F6EE;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--brand-primary);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.reveal-section {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 300ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 300ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-section.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-section {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* Smooth crossfade for showcase & demo frames */
+.frame-fade-in {
+  animation: frameFadeIn 220ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes frameFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(2px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</file>
+
+<file path="src/main.tsx">
+import { StrictMode } from 'react';
+import { createRoot } from 'react-dom/client';
+import './index.css';
+import App from './App';
+
+createRoot(document.getElementById('root')!).render(
+  <StrictMode>
+    <App />
+  </StrictMode>
+);
+</file>
+
+<file path="DESIGN.md">
+# DESIGN.md — DPDP Vault Marketing Website (by VIGAM Labs)
+
+## 1. Brand & Design Philosophy
+DPDP Vault is a 100% on-device, zero-telemetry DPDP Act 2023 & Rules 2025 compliance workspace for Indian SMBs (clinics, D2C brands, CA firms, HR agencies, and small SaaS teams).
+
+The website must feel like a direct continuation of the desktop application—not a separate marketing template. Follow Apple's product and privacy page principles:
+- **Calm authority over fearmongering:** Never open with screaming red penalty banners. Lead with architectural clarity: compliance that never uploads sensitive Indian records to a third-party cloud.
+- **Real UI over decorative graphics:** Showcase real application screenshots inside clean light frames. No abstract 3D blobs, no neon gradients, no fake hand-drawn SVG dashboards.
+- **High-craft minimalism:** Generous whitespace, strict typographic hierarchy, crisp 1px hairlines, and purposeful micro-interactions.
+- **Zero-telemetry ethos on the site itself:** Self-host fonts (`@fontsource/inter`, `@fontsource/jetbrains-mono`), keep JS lean, and avoid bloated animation libraries.
+
+---
+
+## 2. Colour System (Matched to App UI)
+
+### Surfaces & Neutrals
+| Token | Hex | Usage |
+| :--- | :--- | :--- |
+| `--bg-canvas` | `#F5F5F7` | Primary page canvas & alternating section background |
+| `--bg-surface` | `#FFFFFF` | Elevated cards, app window frame, active segmented tab, table container |
+| `--bg-subtle` | `#ECEEEF` | Segmented control track, secondary pill button fill, subtle dividers |
+| `--bg-sidebar-tint` | `#F8F9FA` | Alternating light band / specification table header fill |
+| `--border-hairline` | `rgba(0, 0, 0, 0.08)` | Primary 1px card, input, and table borders |
+| `--border-subtle` | `rgba(0, 0, 0, 0.05)` | Inner dividers and row separators |
+
+### Ink & Typography
+| Token | Hex | Usage |
+| :--- | :--- | :--- |
+| `--ink-primary` | `#1D1D1F` | Headlines, section titles, primary card titles, strong metrics |
+| `--ink-secondary` | `#52555A` | Body copy, feature descriptions, table cells |
+| `--ink-tertiary` | `#6E6E73` | Captions, metadata labels, uppercase micro-headers, footer links |
+
+### Brand Accent (Pine Teal — Directly from App Chrome)
+| Token | Hex | Usage |
+| :--- | :--- | :--- |
+| `--brand-primary` | `#2F6F65` | Primary CTA pill buttons, active focus rings, key links |
+| `--brand-hover` | `#255A52` | Hover state for primary CTAs |
+| `--brand-tint` | `#E6F0EE` | Soft pill highlight, active nav tint, subtle callout fill |
+| `--brand-border` | `#C5DDD9` | Hairline border for soft teal badges/banners |
+
+### Semantic Status Colours (Muted, Never Neon)
+| Token | Hex | Soft Fill | Usage |
+| :--- | :--- | :--- | :--- |
+| `--status-critical` | `#D93025` | `#FDECEC` | Critical ID findings, Section 9 minor alerts, original unredacted diff strike-through |
+| `--status-warning` | `#C97A00` | `#FEF5E6` | Retention radar age tags, stale files, 72-hr breach urgency |
+| `--status-verified` | `#1F8B4C` | `#E9F6EE` | "On-device" indicator dot, hash-chain verified badge, redacted diff output |
+
+---
+
+## 3. Typography
+
+- **Sans / Display:** `'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif`
+- **Monospace:** `'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace`
+
+### Type Scale
+- **Hero H1:** `clamp(2.5rem, 5vw, 4rem)` (`40px–64px`), weight `650`/`700`, line-height `1.06`, letter-spacing `-0.035em`.
+- **Section H2:** `clamp(1.875rem, 3.2vw, 2.75rem)` (`30px–44px`), weight `650`, line-height `1.12`, letter-spacing `-0.025em`.
+- **Card / Chapter H3:** `1.25rem` (`20px`), weight `600`, line-height `1.3`, letter-spacing `-0.015em`.
+- **Lead Subhead:** `1.125rem–1.25rem` (`18px–20px`), weight `400`, line-height `1.55`, colour `--ink-secondary`, max-width `62ch`.
+- **Body Copy:** `0.95rem–1rem` (`15px–16px`), weight `400`, line-height `1.6`, colour `--ink-secondary`.
+- **Eyebrow / Table Header:** `0.72rem` (`11.5px`), weight `600`, uppercase, letter-spacing `0.06em`, colour `--ink-tertiary`.
+- **Data / Metrics / Hashes:** Always apply `font-variant-numeric: tabular-nums`. Use JetBrains Mono for statutory tags (`Sec 8(5)`), file extensions (`.xlsx`, `.pdf`, `.eml`), redaction tokens (`[REDACTED-DPDP]`), and Ed25519/SHA-256 snippets.
+
+---
+
+## 4. Layout, Spacing & Elevation
+
+- **Max container width:** `1160px` (`max-w-[1160px] mx-auto px-6 sm:px-8`).
+- **Editorial reading width:** `740px` for centred hero copy and FAQ.
+- **Section vertical rhythm:** `py-20 lg:py-28` (`80px–112px`). Never crowd sections.
+- **Border radii:**
+  - App window showcase frame: `20px` (`rounded-[20px]`)
+  - Primary cards & interactive panels: `16px` (`rounded-2xl`)
+  - Inner panels / diff boxes: `12px` (`rounded-xl`)
+  - Buttons, segmented tracks, and chips: `9999px` (`rounded-full`)
+- **Shadows (Diffused Apple Elevation):**
+  - Card resting: `0 1px 2px rgba(0, 0, 0, 0.03), 0 8px 24px rgba(0, 0, 0, 0.03)`
+  - Hero app showcase: `0 2px 6px rgba(0, 0, 0, 0.04), 0 28px 70px rgba(0, 0, 0, 0.08)`
+  - Active segmented pill: `0 1px 3px rgba(0, 0, 0, 0.08)`
+
+---
+
+## 5. Page Architecture (8 Sections — Exact Order)
+
+### Section 1: Sticky Minimal Navbar
+- Height `64px`, translucent light bar (`rgba(245, 245, 247, 0.82)` + `backdrop-filter: blur(16px)`), bottom `1px` hairline border.
+- **Left:** DPDP Vault square pine-teal shield/check mark + `DPDP Vault` (bold) + subtle `by VIGAM Labs` caption.
+- **Centre:** 4 plain text links: `Overview`, `Capabilities`, `DPDP Coverage`, `FAQ`.
+- **Right:** Small green dot + `100% On-Device` micro-label (desktop only) + one pine-teal pill CTA (`Try Demo` or `Book Walkthrough`).
+
+### Section 2: Editorial Hero + Interactive Real-App Showcase
+- **Centred Header:**
+  - No floating sparkle/gradient eyebrow pill. Start cleanly with a quiet status line: green dot + `Runs 100% locally · Zero telemetry`.
+  - **H1:** `DPDP compliance that never leaves your desk.`
+  - **Subhead:** `Discover Indian personal data across local PDFs, Excel HR sheets, scanned KYC copies, and legacy exports—then redact, fulfil DSARs, and generate audit proof without uploading a single file to the cloud.`
+  - **CTAs:** Primary pine-teal pill (`Download for Windows / macOS` or `Request Early Access`) + Secondary quiet pill (`See how it works ↓`).
+- **Interactive App Showcase (Hero Centrepiece):**
+  - Directly above the framed screenshot, place an Apple-style segmented pill bar with 5 tabs matching the real app sidebar:
+    1. `Overview` (`/screenshots/overview.png`) — "Readiness score, priority queue, and statutory penalty exposure across five DPDP controls."
+    2. `Files` (`/screenshots/files.png`) — "Deep inspection across 12+ file formats including scanned image-only KYC PDFs via offline OCR."
+    3. `Requests` (`/screenshots/requests.png`) — "90-day DSAR SLA queue, Section 11 access packages, and 72-hour DPBI breach kit."
+    4. `Governance` (`/screenshots/governance.png`) — "Auto-discovered RoPA data map, Retention Radar, and 8-language privacy notices."
+    5. `Audit & Backups` (`/screenshots/audit.png`) — "SHA-256 hash-chained Rule 6 logs, Ed25519 certificates, and AES-256 encrypted backup shredding."
+  - Below the segmented bar: crisp `16:10` white-bordered window frame rendering the active screenshot with a smooth crossfade (`200ms ease`) and a single concise caption underneath.
+  - Include a graceful fallback UI preview card ONLY if a screenshot file hasn't been dropped into `public/screenshots/` yet, clearly labelled with the expected filename so images drop in seamlessly.
+
+### Section 3: Architectural Proof Strip (Replaces Fake Customer Logos)
+- Pure white full-width band bordered top and bottom by `1px` hairlines.
+- 4 clean columns (no icon circles, just strong typographic specs):
+  1. `100% On-Device` — `Runs locally on FastAPI + SQLite. No cloud sync, no external fonts, zero telemetry.`
+  2. `18+ Indian Detectors` — `Verhoeff Aadhaar, PAN inside GSTIN, Luhn cards, 45+ NPCI UPI handles, ABHA & Section 9 minor DOBs.`
+  3. `Offline RapidOCR` — `Reads image-only scanned KYC PDFs and photos locally and burns pixel-level redactions.`
+  4. `Ed25519 + SHA-256` — `Hash-chained Rule 6 audit logs, AES-256 encrypted vault backups, and signed certificates.`
+
+### Section 4: Three Editorial Chapters (Alternating 2-Column Split, No Generic 6-Card Grid)
+Each chapter pairs calm editorial prose on one side (45%) with a high-craft visual frame on the other (55%).
+
+- **Chapter 1 — Discovery & OCR:**
+  - *Label:* `01 · DISCOVERY`
+  - *Heading:* `Find what's hiding across folders, scans, and forgotten backups.`
+  - *Copy:* Explain how Indian SMBs actually store data—Shopify exports, Tally/HR Excel masters, scanned KYC photocopies, clinic lab PDFs, and 4-year-old JSON archives. Highlight zero-false-positive math (Verhoeff/Luhn/GSTIN checksums), hidden metadata layers, and automatic Section 9 minor (`<18`) flagging.
+  - *Visual:* Framed crop of `files.png` + a compact format strip (`PDF · XLSX · CSV · DOCX · EML · JSON · XML · PNG/JPG`).
+
+- **Chapter 2 — Rights & Breach Response (Reversed Layout):**
+  - *Label:* `02 · DSAR & BREACH RESPONSE`
+  - *Heading:* `Meet 90-day DSAR and 72-hour DPBI timelines without panic.`
+  - *Copy:* Highlight the full workflow: log Data Principal tickets with automatic 90-day SLA tracking, export Section 11 Access Summaries without leaking third parties, run coordinate-scoped Section 12 erasure that protects unrelated rows sharing an IFSC, and launch a 72-hour DPBI Breach Kit with automated blast-radius counts.
+  - *Visual:* Framed crop of `requests.png` + a compact 3-step statutory timeline bar (`Sec 11 Access` → `Sec 12 Coordinate Erasure` → `Rule 7 72-Hr DPBI Packet`).
+
+- **Chapter 3 — Governance & Cryptographic Proof:**
+  - *Label:* `03 · GOVERNANCE & AUDIT`
+  - *Heading:* `Stay audit-ready with verifiable local proof.`
+  - *Copy:* Cover Auto-RoPA data mapping, Retention Radar with Rule 8 48-hour pre-erasure notices, Fernet AES-256 encrypted rollback snapshots that can be restored in one click or permanently cryptographically shredded for Section 12(3) final destruction, and tamper-evident Rule 6 logs.
+  - *Visual:* Framed crop of `governance.png` or `audit.png` with a crisp inline hash-chain verification readout (`SHA-256 chain intact · Rule 6 1-year log · Ed25519 signed`).
+
+### Section 5: Live Interactive Workbench (Two Real Micro-Demos in One Clean Card)
+Give visitors hands-on proof of craft using a single elevated white card (`rounded-2xl`) with two segmented modes:
+- **Mode A — Live Remediation Strategy Switcher:**
+  - Segmented buttons: `Original` | `Full Redact` | `Format-Preserving Mask` | `Deterministic Token`.
+  - Shows a realistic synthetic Indian SMB record (Name: `Rohan Deshmukh`, PAN: `ABCPD4821K`, Mobile: `+91 9765432109`, UPI: `rohan.d@okaxis`, IFSC: `HDFC0001234`, Email: `rohan.deshmukh@yahoo.in`) and dynamically transforms each field in monospace with smooth transitions:
+    - Full Redact → `[REDACTED-DPDP]`
+    - Mask → `XXXXXX821K`, `+91-XXXXXX2109`, `ro***@okaxis`, `HDFC0XXXX34`, `r***@yahoo.in`
+    - Tokenize → `[TOK-PAN-8F2A19]`, `[TOK-MOBI-3C91E4]`, `[TOK-UPI-91A6F0]`, `[TOK-IFSC-5E2B88]`, `[TOK-EMAI-7D04B2]`
+  - Note underneath explaining coordinate-scoped redaction (other rows sharing `HDFC0001234` remain untouched) and dry-run diff previews before any file is written.
+- **Mode B — Section 5 Multilingual Privacy Notice Switcher:**
+  - Language pills for all 8 supported offline languages: `English`, `हिन्दी`, `தமிழ்`, `मराठी`, `ಕನ್ನಡ`, `বাংলা`, `తెలుగు`, `ગુજરાતી`.
+  - Clicking any pill immediately updates a crisp live preview of a DPDP Section 5 & Rule 3 itemized privacy notice snippet (real native script translations pulled directly from the app's `NOTICE_TRANSLATIONS` map).
+
+### Section 6: DPDP Act 2023 & Rules 2025 Specification Table
+- Styled like an Apple Tech Specs sheet: clean `1px` horizontal hairlines, crisp left-aligned typography, no heavy coloured backgrounds.
+- Columns: `Statutory Mandate` | `DPDP Reference & Exposure` | `What DPDP Vault Delivers Locally`.
+- Rows covering:
+  1. Privacy & Consent Notices (`Sec 5 · Rule 3`)
+  2. Security Safeguards & Access Logs (`Sec 8(5) · Rule 6 · Up to ₹250 Cr`)
+  3. 72-Hour Data Breach Reporting (`Sec 8(6) · Rule 7 · Up to ₹200 Cr`)
+  4. Retention Limits & 48-Hr Notice (`Sec 8(7) · Rule 8 · Schedule III · Up to ₹50 Cr`)
+  5. Children's Data Safeguards (`Sec 9 · Rule 10 · Up to ₹200 Cr`)
+  6. Data Principal Rights & 90-Day SLA (`Sec 11–14 · Rule 14 · Up to ₹50 Cr`)
+  7. Record of Processing Activities (`Sec 10 · Rule 13`)
+
+### Section 7: Built-in Sandbox & FAQ
+- **Compact Sandbox Callout Strip:** Highlight the built-in 1-click 8-file synthetic Indian SMB workspace (Shopify CSV, HR KYC XLSX with minor DOB, Clinic PDF, Vendor DOCX, Scanned KYC image PDF, 2022 stale JSON, Support EML, and Clean Control CSV) so teams can evaluate every workflow safely before scanning production folders.
+- **Clean Accordion FAQ (5–6 real buyer questions):**
+  - Does any file or metadata ever leave our machine?
+  - Why not use a cloud DPDP SaaS?
+  - What if someone accidentally redacts the wrong record? (Explain Fernet AES-256 vault backups, 1-click Restore, and Permanent Crypto Shred.)
+  - Does it handle scanned Aadhaar/PAN PDFs and regional Indian languages?
+  - Who is DPDP Vault built for? (Clinics, D2C brands, CA firms, HR/payroll teams, Indian SMBs.)
+  - How is it deployed and licensed?
+
+### Section 8: Quiet Closing CTA & Minimal Footer
+- Soft elevated card on `#F5F5F7`:
+  - Headline: `Start with the 8-file demo workspace. Move to your folders when ready.`
+  - Subcopy: `No cloud account, no data sharing agreement required to test.`
+  - Primary pine-teal pill CTA (`Book a 15-min Walkthrough` / `Request Download`) + subtle mailto contact (`hello@vigamai.com`).
+- **Footer:** Single clean hairline top border, `DPDP Vault — A VIGAM Labs product`, links (`Overview`, `DPDP Coverage`, `FAQ`, `Contact`), and a quiet `100% local · Zero telemetry` indicator on the right.
+
+---
+
+## 6. Strict "Do Not Use" Guardrails (Anti-Vibecode Rules)
+- **NO** dark mode default, purple/indigo neon gradients, glowing orbs, or animated mesh backgrounds.
+- **NO** floating eyebrow pills with emojis or sparkle icons (`✨ AI-Powered...`).
+- **NO** repetitive 6-card 3×2 feature grids with icons inside coloured circles.
+- **NO** fake customer logo walls, fake testimonials, or invented metrics ("Trusted by 10,000+ enterprises").
+- **NO** tilted 3D device mockups, browser traffic lights faked poorly, or heavy drop shadows.
+- **NO** external CDN font links (Google Fonts) or third-party tracking scripts—import `@fontsource/inter` and `@fontsource/jetbrains-mono` locally.
+- **NO** placeholder lorem ipsum or vague AI buzzwords ("revolutionise", "supercharge", "seamless next-gen synergy"). Every sentence must name concrete files, DPDP sections, or cryptographic primitives.
+- **NO** hardcoded Aadhaar digit sequences anywhere in the code or interactive demo widgets.
+
+---
+
+## 7. Required Screenshot Assets (`public/screenshots/`)
+Capture at `2×` DPI (`1440×900` viewport, light mode) after seeding clean non-test data (`Aarti Kulkarni (DPO)`, neutral folder path, diverse DSAR rows):
+- `public/screenshots/overview.png`
+- `public/screenshots/files.png`
+- `public/screenshots/requests.png`
+- `public/screenshots/governance.png`
+- `public/screenshots/audit.png`
+</file>
+
+<file path="index.html">
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DPDP Vault by VIGAM Labs — On-Device DPDP Act 2023 Compliance</title>
+    <meta
+      name="description"
+      content="Discover Indian personal data across local PDFs, Excel HR sheets, scanned KYC copies, and legacy exports—then redact, fulfil DSARs, and generate audit proof 100% on-device."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="DPDP Vault by VIGAM Labs — On-Device DPDP Act 2023 Compliance" />
+    <meta
+      property="og:description"
+      content="100% local, zero-telemetry DPDP Act 2023 & Rules 2025 compliance workspace for Indian SMBs. Offline OCR, coordinate-scoped redaction, 90-day DSAR workflows, and Ed25519 audit proof."
+    />
+    <meta property="og:site_name" content="DPDP Vault by VIGAM Labs" />
+    <meta name="theme-color" content="#F5F5F7" />
+    <link rel="icon" type="image/svg+xml" href="/brand/app-icon.svg" />
+  </head>
+  <body class="bg-[#F5F5F7] text-[#1D1D1F] antialiased selection:bg-[#E6F0EE] selection:text-[#1D1D1F]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+</file>
+
+<file path="package.json">
+{
+  "name": "dpdp-vault-website",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.1.1",
+    "@fontsource/jetbrains-mono": "^5.1.1",
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.3"
+  }
+}
+</file>
+
+<file path="postcss.config.js">
+export default {
+  plugins: {
+    tailwindcss: {},
+    autoprefixer: {},
+  },
+};
+</file>
+
+<file path="tailwind.config.js">
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  theme: {
+    extend: {
+      fontFamily: {
+        sans: [
+          'Inter',
+          '-apple-system',
+          'BlinkMacSystemFont',
+          'SF Pro Display',
+          'Segoe UI',
+          'sans-serif',
+        ],
+        mono: [
+          'JetBrains Mono',
+          'ui-monospace',
+          'SFMono-Regular',
+          'Menlo',
+          'Consolas',
+          'monospace',
+        ],
+      },
+      colors: {
+        canvas: '#F5F5F7',
+        surface: '#FFFFFF',
+        subtle: '#ECEEEF',
+        'sidebar-tint': '#F8F9FA',
+        ink: {
+          primary: '#1D1D1F',
+          secondary: '#52555A',
+          tertiary: '#6E6E73',
+        },
+        brand: {
+          primary: '#2F6F65',
+          hover: '#255A52',
+          tint: '#E6F0EE',
+          border: '#C5DDD9',
+        },
+        status: {
+          critical: '#D93025',
+          'critical-soft': '#FDECEC',
+          warning: '#C97A00',
+          'warning-soft': '#FEF5E6',
+          verified: '#1F8B4C',
+          'verified-soft': '#E9F6EE',
+        },
+      },
+      boxShadow: {
+        card: '0 1px 2px rgba(0, 0, 0, 0.03), 0 8px 24px rgba(0, 0, 0, 0.03)',
+        showcase: '0 2px 6px rgba(0, 0, 0, 0.04), 0 28px 70px rgba(0, 0, 0, 0.08)',
+        pill: '0 1px 3px rgba(0, 0, 0, 0.08)',
+      },
+      transitionTimingFunction: {
+        apple: 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+  plugins: [],
+};
+</file>
+
+<file path="tsconfig.json">
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "useDefineForClassFields": true,
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true
+  },
+  "include": ["src"]
+}
+</file>
+
+<file path="tsconfig.tsbuildinfo">
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/accessmodal.tsx","./src/components/architecturalproof.tsx","./src/components/demovideoplayer.tsx","./src/components/editorialchapters.tsx","./src/components/faqandcta.tsx","./src/components/heroshowcase.tsx","./src/components/interactiveworkbench.tsx","./src/components/navbar.tsx","./src/components/spectable.tsx","./src/data/content.ts","./src/hooks/usereveal.ts"],"version":"5.9.3"}
+</file>
+
+<file path="vite.config.ts">
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+
+export default defineConfig({
+  plugins: [react()],
+});
+</file>
+
+</files>
