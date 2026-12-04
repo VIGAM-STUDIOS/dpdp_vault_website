@@ -1,10 +1,12 @@
 import { useState } from 'react';
+import { motion } from 'motion/react';
 import {
   REMEDIATION_STRATEGIES,
   PRIMARY_RECORD_FIELDS,
   RemediationStrategy,
 } from '../data/content';
 import { useReveal } from '../hooks/useReveal';
+import { APPLE_EASE, PILL_SPRING } from '../lib/motion';
 
 export function InteractiveWorkbench() {
   const { ref, isVisible } = useReveal();
@@ -45,13 +47,19 @@ export function InteractiveWorkbench() {
                     key={item.id}
                     type="button"
                     onClick={() => setStrategy(item.id)}
-                    className={`rounded-full px-3.5 py-1.5 text-[12.5px] font-medium transition-all duration-200 ${
-                      active
-                        ? 'bg-white text-[#1D1D1F] shadow-pill'
-                        : 'text-[#52555A] hover:text-[#1D1D1F]'
+                    className={`relative rounded-full px-3.5 py-1.5 text-[12.5px] font-medium transition-colors duration-200 ${
+                      active ? 'text-[#1D1D1F]' : 'text-[#52555A] hover:text-[#1D1D1F]'
                     }`}
                   >
-                    {item.label}
+                    {active && (
+                      <motion.span
+                        layoutId="strategy-pill"
+                        transition={PILL_SPRING}
+                        className="absolute inset-0 rounded-full bg-white shadow-pill"
+                        aria-hidden="true"
+                      />
+                    )}
+                    <span className="relative z-10">{item.label}</span>
                   </button>
                 );
               })}
@@ -75,7 +83,7 @@ export function InteractiveWorkbench() {
                 </tr>
               </thead>
               <tbody className="divide-y divide-black/[0.05] text-[13.5px]">
-                {PRIMARY_RECORD_FIELDS.map((field) => {
+                {PRIMARY_RECORD_FIELDS.map((field, index) => {
                   const original = field.values.original;
                   const next = field.values[strategy];
                   const changed = strategy !== 'original';
@@ -84,17 +92,25 @@ export function InteractiveWorkbench() {
                       <td className="px-4 py-3 font-medium text-[#1D1D1F]">{field.label}</td>
                       <td className="px-4 py-3 font-mono text-[12.5px] tabular-nums">
                         <span
-                          className={
+                          className={`transition-colors duration-200 ${
                             changed
                               ? 'text-[#D93025] line-through decoration-[#D93025]/60'
                               : 'text-[#1D1D1F]'
-                          }
+                          }`}
                         >
                           {original}
                         </span>
                       </td>
                       <td className="px-4 py-3 font-mono text-[12.5px] font-medium tabular-nums">
-                        <span
+                        <motion.span
+                          key={`${field.key}-${strategy}`}
+                          initial={{ opacity: 0, y: 5 }}
+                          animate={{ opacity: 1, y: 0 }}
+                          transition={{
+                            duration: 0.18,
+                            delay: index * 0.025,
+                            ease: APPLE_EASE,
+                          }}
                           className={`inline-block rounded-md px-2 py-0.5 transition-colors duration-200 ${
                             changed
                               ? 'bg-[#E9F6EE] text-[#1F8B4C]'
@@ -102,7 +118,7 @@ export function InteractiveWorkbench() {
                           }`}
                         >
                           {next}
-                        </span>
+                        </motion.span>
                       </td>
                     </tr>
                   );
